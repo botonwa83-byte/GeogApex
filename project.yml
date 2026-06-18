@@ -1,6 +1,6 @@
-name: PolApex
+name: GeogApex
 options:
-  bundleIdPrefix: com.polapex
+  bundleIdPrefix: com.geogapex
   deploymentTarget:
     iOS: "16.0"
   createIntermediateGroups: true
@@ -12,37 +12,37 @@ settings:
     TARGETED_DEVICE_FAMILY: "1,2"
     DEVELOPMENT_LANGUAGE: zh-Hans
 schemes:
-  PolApex:
+  GeogApex:
     build:
       targets:
-        PolApex: all
+        GeogApex: all
     run:
-      storeKitConfiguration: PolApex.storekit
+      storeKitConfiguration: GeogApex.storekit
     test:
       targets:
-        - PolApexTests
+        - GeogApexTests
 targets:
-  PolApexTests:
+  GeogApexTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - path: PolApexTests
+      - path: GeogApexTests
     dependencies:
-      - target: PolApex
+      - target: GeogApex
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
-  PolApex:
+  GeogApex:
     type: application
     platform: iOS
     sources:
-      - path: PolApex
+      - path: GeogApex
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.polapex.app
-        PRODUCT_NAME: PolApex
+        PRODUCT_BUNDLE_IDENTIFIER: com.geogapex.app
+        PRODUCT_NAME: GeogApex
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: PolApex
+        INFOPLIST_KEY_CFBundleDisplayName: GeogApex
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait"
