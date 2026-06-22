@@ -87,11 +87,15 @@ enum GeographyTopic: String, Codable, CaseIterable, Identifiable {
     case atmosphere
     case hydrologyLandform
     case naturalEnvironment
+    case naturalDisaster
+    case oceanMovement
     case populationUrban
     case industryTransport
     case regionalDevelopment
     case resourceSecurity
     case mapChart
+    case regionalChina
+    case regionalWorld
     case sprint
 
     var id: String { rawValue }
@@ -105,11 +109,15 @@ enum GeographyTopic: String, Codable, CaseIterable, Identifiable {
         case .atmosphere: return "大气与气候"
         case .hydrologyLandform: return "水文与地貌"
         case .naturalEnvironment: return "自然环境整体性"
+        case .naturalDisaster: return "自然灾害与防治"
+        case .oceanMovement: return "海水运动"
         case .populationUrban: return "人口与城市"
         case .industryTransport: return "产业与交通区位"
         case .regionalDevelopment: return "区域发展"
         case .resourceSecurity: return "资源环境安全"
         case .mapChart: return "地图图表判读"
+        case .regionalChina: return "中国分区地理"
+        case .regionalWorld: return "世界分区地理"
         case .sprint: return "冲刺综合"
         }
     }
@@ -117,8 +125,8 @@ enum GeographyTopic: String, Codable, CaseIterable, Identifiable {
     var stage: Stage {
         switch self {
         case .juniorEarthMap, .juniorChinaWorld, .juniorRegionalBasics: return .junior
-        case .earthMovement, .atmosphere, .hydrologyLandform, .naturalEnvironment, .populationUrban, .industryTransport: return .required
-        case .regionalDevelopment, .resourceSecurity, .mapChart: return .elective
+        case .earthMovement, .atmosphere, .hydrologyLandform, .naturalEnvironment, .naturalDisaster, .oceanMovement, .populationUrban, .industryTransport: return .required
+        case .regionalDevelopment, .resourceSecurity, .mapChart, .regionalChina, .regionalWorld: return .elective
         case .sprint: return .sprint
         }
     }
@@ -132,9 +140,13 @@ enum GeographyTopic: String, Codable, CaseIterable, Identifiable {
         case .atmosphere: return "cloud.sun"
         case .hydrologyLandform: return "water.waves"
         case .naturalEnvironment: return "leaf"
+        case .naturalDisaster: return "exclamationmark.triangle"
+        case .oceanMovement: return "arrow.triangle.2.circlepath"
         case .populationUrban: return "building.2"
         case .industryTransport: return "shippingbox.and.arrow.backward"
         case .regionalDevelopment: return "point.3.connected.trianglepath.dotted"
+        case .regionalChina: return "flag"
+        case .regionalWorld: return "globe"
         case .resourceSecurity: return "shield.lefthalf.filled"
         case .mapChart: return "chart.xyaxis.line"
         case .sprint: return "target"
@@ -159,6 +171,8 @@ enum GeographyWeapon: String, Codable, CaseIterable, Identifiable {
     case chartTrapFilter
     case materialSlicer
     case answerTemplate
+    case disasterChainAnalysis
+    case oceanCurrentModel
 
     var id: String { rawValue }
 
@@ -180,6 +194,8 @@ enum GeographyWeapon: String, Codable, CaseIterable, Identifiable {
         case .chartTrapFilter: return "图表排雷"
         case .materialSlicer: return "材料切片"
         case .answerTemplate: return "综合题模板"
+        case .disasterChainAnalysis: return "灾害链分析"
+        case .oceanCurrentModel: return "洋流分布模型"
         }
     }
 
@@ -198,6 +214,8 @@ enum GeographyWeapon: String, Codable, CaseIterable, Identifiable {
         case .industryChain: return "arrow.triangle.branch"
         case .urbanPopulationModel: return "building.2.crop.circle"
         case .humanLandCoordination: return "leaf.circle"
+        case .disasterChainAnalysis: return "exclamationmark.triangle"
+        case .oceanCurrentModel: return "arrow.triangle.2.circlepath"
         case .chartTrapFilter: return "exclamationmark.triangle"
         case .materialSlicer: return "scissors"
         case .answerTemplate: return "text.append"
@@ -215,7 +233,7 @@ struct KnowledgePoint: Codable, Identifiable {
     var keywords: [String] = []
     var explanation: KnowledgeExplanation = KnowledgeExplanation()
 
-    var hasDeepExplanation: Bool { explanation.hasDepth }
+    var hasDeepExplanation: Bool { explanation.isHandAuthored }
     var mustReciteLines: [String] { explanation.mustRecite.isEmpty ? [detail] : explanation.mustRecite }
     var sampleAnswerSentences: [String] {
         explanation.sampleAnswerSentences.isEmpty ? [detail] : explanation.sampleAnswerSentences
@@ -238,17 +256,9 @@ struct KnowledgeExplanation: Codable, Equatable {
     var commonTraps: [String] = []
     var sampleAnswerSentences: [String] = []
     var reciteChecklist: [String] = []
-
-    var hasDepth: Bool {
-        !mustRecite.isEmpty ||
-        !plainExplanation.isEmpty ||
-        !answerTemplate.isEmpty ||
-        !triggerScenes.isEmpty ||
-        !confusions.isEmpty ||
-        !commonTraps.isEmpty ||
-        !sampleAnswerSentences.isEmpty ||
-        !reciteChecklist.isEmpty
-    }
+    /// True only for explanations hand-authored in `MainLineData.deepExplanations`;
+    /// false for the generic template-filled fallback so paywall/UI "深讲" claims stay honest.
+    var isHandAuthored: Bool = false
 }
 
 struct LearningNode: Codable, Identifiable {
@@ -290,6 +300,7 @@ struct GeographyQuestion: Codable, Identifiable {
     let explanation: String
     var trapTags: [String] = []
     var weapon: GeographyWeapon? = nil
+    var diagram: GeoDiagram? = nil
 }
 
 struct SubjectiveQuestion: Identifiable {
@@ -303,6 +314,7 @@ struct SubjectiveQuestion: Identifiable {
     let prompt: String
     let answerPoints: [String]
     let diagnostics: [String]
+    let diagram: GeoDiagram?
 
     init(id: String,
          nodeId: String,
@@ -313,7 +325,8 @@ struct SubjectiveQuestion: Identifiable {
          material: String,
          prompt: String,
          answerPoints: [String],
-         diagnostics: [String]) {
+         diagnostics: [String],
+         diagram: GeoDiagram? = nil) {
         self.id = id
         self.nodeId = nodeId
         self.knowledgeId = knowledgeId
@@ -324,6 +337,7 @@ struct SubjectiveQuestion: Identifiable {
         self.prompt = prompt
         self.answerPoints = answerPoints
         self.diagnostics = diagnostics
+        self.diagram = diagram
     }
 }
 
@@ -441,6 +455,7 @@ struct MaterialCase: Codable, Identifiable {
     let knowledgeIds: [String]
     let answerSentences: [String]
     let diagnostics: [String]
+    var diagram: GeoDiagram? = nil
 }
 
 struct ConceptNode: Identifiable {

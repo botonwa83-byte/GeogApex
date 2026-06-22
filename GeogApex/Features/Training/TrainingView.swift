@@ -544,6 +544,10 @@ struct SubjectiveQuestionDetailView: View {
                 }
                 .cardSurface()
 
+                if let diagram = item.diagram {
+                    GeoDiagramView(diagram: diagram)
+                }
+
                 VStack(alignment: .leading, spacing: Spacing.sm) {
                     SectionHeader(title: "参考答案与采分点", systemImage: "list.bullet.clipboard", accent: .apexRed)
                     ForEach(Array(item.answerPoints.enumerated()), id: \.offset) { index, point in

@@ -15,7 +15,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B6BD3C78980DC92C5BD7121B"
+               BlueprintIdentifier = "BDBB370BFE549466D3DCF86C"
                BuildableName = "GeogApex.app"
                BlueprintName = "GeogApex"
                ReferencedContainer = "container:GeogApex.xcodeproj">
@@ -32,7 +32,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B6BD3C78980DC92C5BD7121B"
+            BlueprintIdentifier = "BDBB370BFE549466D3DCF86C"
             BuildableName = "GeogApex.app"
             BlueprintName = "GeogApex"
             ReferencedContainer = "container:GeogApex.xcodeproj">
@@ -44,7 +44,7 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B5D95200BA9D4400CB2738B5"
+               BlueprintIdentifier = "57C64BAD1CDCCA41EEFF0ED1"
                BuildableName = "GeogApexTests.xctest"
                BlueprintName = "GeogApexTests"
                ReferencedContainer = "container:GeogApex.xcodeproj">
@@ -68,7 +68,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B6BD3C78980DC92C5BD7121B"
+            BlueprintIdentifier = "BDBB370BFE549466D3DCF86C"
             BuildableName = "GeogApex.app"
             BlueprintName = "GeogApex"
             ReferencedContainer = "container:GeogApex.xcodeproj">
@@ -90,7 +90,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B6BD3C78980DC92C5BD7121B"
+            BlueprintIdentifier = "BDBB370BFE549466D3DCF86C"
             BuildableName = "GeogApex.app"
             BlueprintName = "GeogApex"
             ReferencedContainer = "container:GeogApex.xcodeproj">

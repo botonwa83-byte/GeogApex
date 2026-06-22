@@ -3,14 +3,18 @@ import XCTest
 
 final class GeogApexTests: XCTestCase {
     func testMainLineHasGeographyCoverage() {
-        XCTAssertEqual(MainLineData.nodes.count, 18)
-        XCTAssertEqual(MainLineData.nodes.map(\.order), Array(1...18))
+        XCTAssertEqual(MainLineData.nodes.count, 48)
+        XCTAssertEqual(Set(MainLineData.nodes.map(\.order)), Set(1...48))
         XCTAssertEqual(Set(MainLineData.nodes.map(\.id)).count, MainLineData.nodes.count)
         XCTAssertTrue(MainLineData.nodes.prefix(3).allSatisfy { $0.stage == .junior })
         XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .atmosphere })
         XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .hydrologyLandform })
         XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .industryTransport })
         XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .regionalDevelopment })
+        XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .naturalDisaster })
+        XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .oceanMovement })
+        XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .regionalChina })
+        XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .regionalWorld })
         XCTAssertEqual(MainLineData.nodes.last?.stage, .sprint)
     }
 
@@ -42,7 +46,7 @@ final class GeogApexTests: XCTestCase {
 
             let topics = Set(set.subjectiveQuestions.compactMap { MainLineData.node(id: $0.nodeId)?.topic })
             XCTAssertTrue(topics.contains(.atmosphere))
-            XCTAssertTrue(topics.contains(.hydrologyLandform))
+            XCTAssertTrue(topics.contains(.resourceSecurity))
             XCTAssertTrue(topics.contains(.industryTransport))
             XCTAssertTrue(topics.contains(.regionalDevelopment))
         }

@@ -16,25 +16,26 @@ enum ExamPracticeBlueprint {
 
     static let choiceTopicSlots: [(topic: GeographyTopic, count: Int)] = [
         (.earthMovement, 2),
-        (.atmosphere, 3),
-        (.hydrologyLandform, 3),
+        (.atmosphere, 2),
+        (.hydrologyLandform, 2),
         (.naturalEnvironment, 2),
         (.populationUrban, 2),
         (.industryTransport, 2),
         (.regionalDevelopment, 1),
+        (.resourceSecurity, 2),
         (.mapChart, 1)
     ]
 
     static let subjectiveTopicSlots: [GeographyTopic] = [
         .atmosphere,
-        .hydrologyLandform,
+        .resourceSecurity,
         .industryTransport,
         .regionalDevelopment
     ]
 
     static let subjectiveQuestionSlots: [(topic: GeographyTopic, type: SubjectiveQuestionType, score: Int)] = [
         (.atmosphere, .cause, 12),
-        (.hydrologyLandform, .impact, 12),
+        (.resourceSecurity, .impact, 12),
         (.industryTransport, .evaluation, 14),
         (.regionalDevelopment, .measure, 14)
     ]

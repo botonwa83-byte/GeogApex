@@ -135,6 +135,8 @@ enum PracticeLinker {
         case .chartTrapFilter: return TrapDrillData.all.map(\.knowledgeId)
         case .materialSlicer: return ["k0601", "k1301", "k1801"]
         case .answerTemplate: return ["k1801", "k1802", "k1701"]
+        case .disasterChainAnalysis: return ["k2001", "k2002", "k2003", "k2004"]
+        case .oceanCurrentModel: return ["k2005", "k2006"]
         }
     }
 

@@ -654,6 +654,10 @@ struct QuestionDetailView: View {
                 }
                 .cardSurface()
 
+                if let diagram = question.diagram {
+                    GeoDiagramView(diagram: diagram)
+                }
+
                 ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
                     Button {
                         selectedIndex = index

@@ -7,282 +7,456 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		035C9B93C994E81C00C5FE8F /* ReviewProgressManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA980E098034F30A6536B79E /* ReviewProgressManager.swift */; };
-		0B91D3038BCCFBF838E655C2 /* AuthoredPracticeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4138FBE7C14D1BAC9F7F565D /* AuthoredPracticeData.swift */; };
-		0DF8B77BEED4BE6F1EA3D2AD /* ExpansionData.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCAA4D3A4DC8D5960CE07A5C /* ExpansionData.swift */; };
-		281C4DDA429D7D98DAD70DAB /* GeogApexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3108101FBDD42EAC32AFBB15 /* GeogApexApp.swift */; };
-		2A5E8FCA5BF0EECECACB8F5D /* PracticeLinker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F275FBFFE0C77C242136AC87 /* PracticeLinker.swift */; };
-		312A1F0E77C84B8D9A4A4B11 /* HardPointLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312A1F0D77C84B8D9A4A4B11 /* HardPointLabView.swift */; };
-		3411248F7C00C4CD9A866283 /* ReviewScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3761E3A215CE1C9865006ED /* ReviewScheduler.swift */; };
-		36ACB8C8F6FBBF4FBC2A16EC /* TrapDrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C212E781575E286690DC42B /* TrapDrillView.swift */; };
-		3C6B543358B67BF9409B469D /* GeogContentData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D655705D1092C8C4EFA3B9E9 /* GeogContentData.swift */; };
-		40BDFC3C5EA656FCAFD5620A /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1BB0899F28C30FD85508F0 /* ReviewView.swift */; };
-		4D05A2AB923F0DAD971F7E17 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A085CBBCB508AE30B3C8D28 /* TrainingView.swift */; };
-		62DAF7F99A43A65B70AC8D82 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEBDADE3661041F73D444609 /* PaywallView.swift */; };
-		7A7DC3FAC679E7F5D3F4CD6F /* GeographyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4799D4AB5007D110090C33B6 /* GeographyModels.swift */; };
-		7F21F888EBBA52A797604132 /* ConceptGraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B012EF863470A6ECF1E865F5 /* ConceptGraphView.swift */; };
-		95DF7035F4C67CA5B9F2ACEA /* GeogApexTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5BB2BD66299779425A7BEE5 /* GeogApexTests.swift */; };
-		9685187525F60C8802B47F8D /* AnswerTemplateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03DF71447E250A01D376CF21 /* AnswerTemplateView.swift */; };
-		9B0E748ADA766E44CA637283 /* PromoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4509B9E7601BFEBE77A8E103 /* PromoView.swift */; };
-		A22811296C9910A8DC664F9C /* PremiumContentPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9015C1A04B9161BC7D2D3B /* PremiumContentPlan.swift */; };
-		ADDC933474E024DD00AF7F41 /* SubjectMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01EA793C87972B24B1C094F8 /* SubjectMatrixView.swift */; };
-		C5AEC3DF548B3FC71457A239 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9EF23838627CA33AC1394BC /* RootView.swift */; };
-		D6CA415EF601B238BA29A83C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4CDA81148EF2583B31ADEA6 /* ProfileView.swift */; };
-		D82503ADC90D4B4FCF2B8A9B /* ThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D815EAA4A15EB8942461AFB /* ThemeColors.swift */; };
-		DF22D11616704765B41625C1 /* ExamPracticeBlueprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AA75DFCF00DC841AEF0111 /* ExamPracticeBlueprint.swift */; };
-		E8A674FDC8AFB90795E28003 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C4F194A2001A3FBB6250412 /* PurchaseManager.swift */; };
-		EDB96B957B2FCC29C53841E1 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31D7EF374398E179C687A699 /* DesignSystem.swift */; };
-		EDBADA56565E17BB44B20BD0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00472826424FD4B036B492A3 /* Assets.xcassets */; };
-		F64466B165424D5F75E84C6A /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3FB1FD5E33261A3B99C9267 /* Stage.swift */; };
-		F78A7FCC99DCA33243041E15 /* ProgressManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F150070B8C8759EA817412 /* ProgressManager.swift */; };
-		F8159175684100F744FF422A /* AscentPathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCD3A72FDB61F51CA426C93 /* AscentPathView.swift */; };
+		002F6E4FC0E2FBA03236A778 /* MainLineData+Junior.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDBD952169C27604A20A5B56 /* MainLineData+Junior.swift */; };
+		03B925AB05EBF61D1125D213 /* GeoDiagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = F131832812A31C2CCABEEDBF /* GeoDiagram.swift */; };
+		0915B80DC7FADF799FDA0EDE /* MainLineData+DeepBatch7.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6C532F9110AAD9338B3641 /* MainLineData+DeepBatch7.swift */; };
+		0C863BC131468B9EFA3BCFDC /* PremiumContentPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87F2D3B3AFFF39CF8B2B4EF6 /* PremiumContentPlan.swift */; };
+		0CDC382EAE1FAE25DC9AD552 /* MainLineData+DeepBatch3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97A240C633AD3B65C23F3271 /* MainLineData+DeepBatch3.swift */; };
+		0DAF2ABFE8446725E03BFB08 /* AscentPathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808CAEAE176D548096D150B5 /* AscentPathView.swift */; };
+		0E9C78A99A629FCF380665E5 /* MainLineData+Required2Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B011F96F5D82364BB699E6F /* MainLineData+Required2Supplement.swift */; };
+		12EE6AC14A094C83B6B56C2B /* MainLineData+Elective3.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAA44908299BFCD64446B48 /* MainLineData+Elective3.swift */; };
+		14446B114C91465A79A82746 /* MainLineData+RegionalChina.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B14BDC5B971D69D825691A0 /* MainLineData+RegionalChina.swift */; };
+		144944BE23C83FE4425D2303 /* AuthoredSubjectiveQuestionData+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3E511C4526895190178741 /* AuthoredSubjectiveQuestionData+Core.swift */; };
+		159C58D2E869DE2ACDC2575A /* TrapDrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9CE6933D7EE893FB5F5431 /* TrapDrillView.swift */; };
+		1703BFFA68ABA2D8D18BDF6F /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BE8E9B8B1966761928AE62C /* ReviewView.swift */; };
+		1D4080E171B7BF002EA76816 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A87F951705E8F4C45B91269 /* ProfileView.swift */; };
+		1D9B4DF70AE452F9FAF4A8DE /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1B9B1DC10A08390B237B03E /* DesignSystem.swift */; };
+		1E25F4943FBDEDBCA1636716 /* GeographyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 343A40181C51866749B22341 /* GeographyModels.swift */; };
+		1FF0FC343FFBE99455D95094 /* ThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1128DE5EE510E9C8C3B8716 /* ThemeColors.swift */; };
+		20D058C87A9781CA40CEE50D /* GeoDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F3EDC18328BD4E6F694037 /* GeoDiagramView.swift */; };
+		21DD03F268508877C4467FCB /* AuthoredQuestionData+Junior.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE2FB61AABDA2BFD34801CF4 /* AuthoredQuestionData+Junior.swift */; };
+		228B14E584DEC2505274F3CA /* AuthoredQuestionData+Required1Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205344975BB304A27E0CAD1C /* AuthoredQuestionData+Required1Supplement.swift */; };
+		22FFEAE53078BEE6F4A8C4C8 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC61B71CE2AB1F27B0E170FE /* RootView.swift */; };
+		249B2A7CDE6918BD8B8D92D1 /* AuthoredQuestionData+Required2Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B3FD8350BF8B9E1096038A /* AuthoredQuestionData+Required2Supplement.swift */; };
+		24AF78ABB6915A6921B107A5 /* GeogApexTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA05E7E63DC0683A7693AF2 /* GeogApexTests.swift */; };
+		27305FC0FA0811152602AECB /* AuthoredSubjectiveQuestionData+Batch4.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514D357BAED9E1B8B5B0D830 /* AuthoredSubjectiveQuestionData+Batch4.swift */; };
+		2924C2F39FBF29E899BF94EA /* AuthoredSubjectiveQuestionData+Batch6.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3229F8DFE85AD43E2992508A /* AuthoredSubjectiveQuestionData+Batch6.swift */; };
+		2A6B94A016795ECD5445905D /* SubjectMatrixData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E4DAE684B2A7CE3A879B48 /* SubjectMatrixData.swift */; };
+		2B4DD9BDFFBFEE675FD316B3 /* MainLineData+Required1Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BEC9275A5CEFE771C7EE1A /* MainLineData+Required1Supplement.swift */; };
+		3371D2438021CA53F103E043 /* SubjectMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96D1233ABE671A203239EBFE /* SubjectMatrixView.swift */; };
+		342DE1FD1A3C1F655C1DB671 /* ReviewProgressManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E178094F66345162F36AC4 /* ReviewProgressManager.swift */; };
+		39519D56E54342BBE044FD75 /* MainLineData+DeepBatch4.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F921BEA4446EFBFFB23B497 /* MainLineData+DeepBatch4.swift */; };
+		39A9E670CE1A48E62A504877 /* ExamPracticeBlueprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2999DB9EDE85B06EF771ADFC /* ExamPracticeBlueprint.swift */; };
+		42989CABFEC0DA0FDBC5AC06 /* MainLineData+Elective2Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1773F4389B833CA1C3873EE /* MainLineData+Elective2Supplement.swift */; };
+		47DDDADB62FC37FEAA003800 /* GeogApexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110A336CEA103F3BF9370937 /* GeogApexApp.swift */; };
+		4AF1B3A007A6FC4B1196B781 /* AuthoredQuestionData+Required2.swift in Sources */ = {isa = PBXBuildFile; fileRef = D251C23169646601B135C048 /* AuthoredQuestionData+Required2.swift */; };
+		559D9E1DF33B15AA920808D8 /* AuthoredSubjectiveQuestionData+Original.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91857E4B1DEA5C17AFB3599E /* AuthoredSubjectiveQuestionData+Original.swift */; };
+		57B5A1C91AB6312292F49E01 /* AuthoredQuestionData+Sprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F482CA68ADB81149A4BCE0 /* AuthoredQuestionData+Sprint.swift */; };
+		5A3B7C50BA3C0D73662FCEEB /* MainLineData+Elective1.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2D09BDE803FAC7B581555D /* MainLineData+Elective1.swift */; };
+		5A9AAD094C3448976AE07B2E /* AuthoredQuestionData+Required1.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2F74CB833A6E1F6E86151DA /* AuthoredQuestionData+Required1.swift */; };
+		5D2B2E14AA395A75841523E0 /* MainLineData+Elective3Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057A2B3555D2A8F57316F96D /* MainLineData+Elective3Supplement.swift */; };
+		649DB1C8DA6FC5FBD9B59647 /* MainLineData+Elective1Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = D55031F2BF4D90BEF9AEE44C /* MainLineData+Elective1Supplement.swift */; };
+		6879C1F6271A72624E1151B6 /* MainLineData+RegionalWorld.swift in Sources */ = {isa = PBXBuildFile; fileRef = C901BF7C7ABD6E0F2DC02C9B /* MainLineData+RegionalWorld.swift */; };
+		6A38AB1A1EF7C35E5EA10EA1 /* AnswerTemplateData.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01FF6ABE4A3C4AC1BCC490E /* AnswerTemplateData.swift */; };
+		6DB1D05D356D030A4DFDA383 /* BossDuelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBDFEEBC3579FB412B70476E /* BossDuelData.swift */; };
+		74B6D47417681B2DF16B3A47 /* MainLineData+DeepBatch5.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6A97AF4B416E2F466415540 /* MainLineData+DeepBatch5.swift */; };
+		75BD09F665A7C4742B1E9FA6 /* MainLineData+DeepBatch2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0666DA31B1C34F38E9E65E /* MainLineData+DeepBatch2.swift */; };
+		780F06FC7A836DB599F1B7C6 /* ConceptGraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8B0E6E733662C3862B49EB1 /* ConceptGraphView.swift */; };
+		7A0C8061552608B3D896E659 /* AnswerTemplateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E094538B537C6B49EC267BEB /* AnswerTemplateView.swift */; };
+		7B65BC6840BA3F05C0928FB1 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C479952CCA0F84054A23F88C /* PurchaseManager.swift */; };
+		8110FAC1D4C5346D1E268709 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B74E6AFAE0D22670A2BCDD1 /* Stage.swift */; };
+		8AECD497ABB98E5F63D67084 /* AuthoredSubjectiveQuestionData+Batch1.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2AFC7247FFB0FE1EFAAFF8A /* AuthoredSubjectiveQuestionData+Batch1.swift */; };
+		8F2F4CB0D5F333D4CCF50E91 /* AuthoredQuestionData+Elective2Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DCCA0145527CDA21BFC509E /* AuthoredQuestionData+Elective2Supplement.swift */; };
+		8F5D8A651873AC3CAABFF89C /* PromoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCBB0CA42A6A0BA29C96548 /* PromoView.swift */; };
+		963A11598EEDBAA8EC016D5A /* MainLineData+Sprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B3263DA8B816BBF2E74FFC /* MainLineData+Sprint.swift */; };
+		A92341E8ED14C76145660DCC /* AuthoredQuestionData+RegionalChina.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E2166A6D4D79036277F52A /* AuthoredQuestionData+RegionalChina.swift */; };
+		A9792AC3F9A82FA003E6050F /* MainLineData+Required2.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18DD913135AC4533AFDA703 /* MainLineData+Required2.swift */; };
+		AC26A7A518807016D86CEFEC /* GeogContentData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3777CDF8071C3300F44E2610 /* GeogContentData.swift */; };
+		B07838C313A59C584245E712 /* AuthoredQuestionData+Elective3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC3DF26A16D0DD8CDB147B6 /* AuthoredQuestionData+Elective3.swift */; };
+		B08C4FB3D3FC71CE0DBA8AC8 /* MainLineData+DeepBatch6.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F145900E256882551717D39 /* MainLineData+DeepBatch6.swift */; };
+		B0EA88D4611DC82378533609 /* TrapDrillData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0346A8917576F471645A330E /* TrapDrillData.swift */; };
+		B22730A25032CE81B5BA8B12 /* PracticeLinker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 241B889C2E47EA15CE7DE9A7 /* PracticeLinker.swift */; };
+		B3F5F67496D7F27961E380F0 /* MainLineData+Required1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C953056B94AF8C7CF361877 /* MainLineData+Required1.swift */; };
+		B6E8D384BD57E52A45404BCF /* AuthoredSubjectiveQuestionData+Batch3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C537F23433E0CFEA57A5FD4 /* AuthoredSubjectiveQuestionData+Batch3.swift */; };
+		CD171C0113B41A9E1E43D244 /* MainLineData+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6B049651C54BD40AAD3E35 /* MainLineData+Core.swift */; };
+		D6B649A1C915573DA5248562 /* AuthoredQuestionData+Elective3Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = D521C310CFC2D3CBE6969174 /* AuthoredQuestionData+Elective3Supplement.swift */; };
+		D80BAFEAE3EAF4F752B9CB1D /* MainLineData+Elective2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F4D839441A0D7F3EEABF798 /* MainLineData+Elective2.swift */; };
+		D8845C4312F4D736225F740B /* ReviewScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 444E52DBB2A70C0E7E83EC27 /* ReviewScheduler.swift */; };
+		D89D1751D9B5BFCBAB29EB23 /* MaterialCaseData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57F4F6D3AACE3559224F2DB5 /* MaterialCaseData.swift */; };
+		D9D514134913DFC02EB3D1AE /* MainLineData+DeepBatch1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 964462D257F452B56B799DCE /* MainLineData+DeepBatch1.swift */; };
+		DBE0FCED784E83A227D8F1CD /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 621A0182C340AFF996563EF2 /* TrainingView.swift */; };
+		DBF49876EF641E15BD91FD5E /* AuthoredSubjectiveQuestionData+Batch2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2EC1A1BBBF47CBFB748F7C /* AuthoredSubjectiveQuestionData+Batch2.swift */; };
+		DC315DBFE8F5F220D34276F5 /* ProgressManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E6144453B6A87449A00DC97 /* ProgressManager.swift */; };
+		EA304CA2AC489A1F445C3D89 /* AuthoredSubjectiveQuestionData+Batch5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FECED517E08790C943AE56F /* AuthoredSubjectiveQuestionData+Batch5.swift */; };
+		ECEFF001AF26B0CFA6C5764F /* HardPointLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E91E0821EDBDEBDEC578BAD2 /* HardPointLabView.swift */; };
+		EF52282C597B5D1057AD3FCE /* AuthoredQuestionData+Elective2.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1C1B25B1E2EBFCC731DB0B /* AuthoredQuestionData+Elective2.swift */; };
+		F008E11925CB47745C248728 /* AuthoredQuestionData+Elective1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EEA668A9EAF50A7E0BF3D4A /* AuthoredQuestionData+Elective1.swift */; };
+		F01F51220761DBCF103848CB /* AuthoredQuestionData+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ACB0F8A561797E1BD533029 /* AuthoredQuestionData+Core.swift */; };
+		F506A89034658607D7E87536 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF880D3BDA9F682FEA7FE80 /* PaywallView.swift */; };
+		F52122DB4224A2801236A1BF /* MainLineData+DeepOriginal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C48815001B23E08F0C88F32 /* MainLineData+DeepOriginal.swift */; };
+		F84D8DC23D02974EC9786747 /* AuthoredQuestionData+Elective1Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50E3E3DC7A47C2FE56ABFBA /* AuthoredQuestionData+Elective1Supplement.swift */; };
+		FF2A5AD2F71A1EBB0FDE3D50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1CD8A5A277040B21CB50E4AD /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		E728654B2C7B96843FFC2341 /* PBXContainerItemProxy */ = {
+		D00B1DDAD31C357C8A84F720 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 1CC5F7A8DE3A71FE3B656484 /* Project object */;
+			containerPortal = C34FF62BB340EADB2EFB729D /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = B6BD3C78980DC92C5BD7121B;
+			remoteGlobalIDString = BDBB370BFE549466D3DCF86C;
 			remoteInfo = GeogApex;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		00472826424FD4B036B492A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		01EA793C87972B24B1C094F8 /* SubjectMatrixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectMatrixView.swift; sourceTree = "<group>"; };
-		01F150070B8C8759EA817412 /* ProgressManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressManager.swift; sourceTree = "<group>"; };
-		03DF71447E250A01D376CF21 /* AnswerTemplateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerTemplateView.swift; sourceTree = "<group>"; };
-		2C4F194A2001A3FBB6250412 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
-		3108101FBDD42EAC32AFBB15 /* GeogApexApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogApexApp.swift; sourceTree = "<group>"; };
-		312A1F0D77C84B8D9A4A4B11 /* HardPointLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardPointLabView.swift; sourceTree = "<group>"; };
-		31D7EF374398E179C687A699 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
-		3A085CBBCB508AE30B3C8D28 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
-		4138FBE7C14D1BAC9F7F565D /* AuthoredPracticeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthoredPracticeData.swift; sourceTree = "<group>"; };
-		4509B9E7601BFEBE77A8E103 /* PromoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromoView.swift; sourceTree = "<group>"; };
-		4799D4AB5007D110090C33B6 /* GeographyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyModels.swift; sourceTree = "<group>"; };
-		6DB34A56551108A7331B3F37 /* GeogApex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeogApex.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		7D815EAA4A15EB8942461AFB /* ThemeColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeColors.swift; sourceTree = "<group>"; };
-		9C212E781575E286690DC42B /* TrapDrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrapDrillView.swift; sourceTree = "<group>"; };
-		A9EF23838627CA33AC1394BC /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		AE9015C1A04B9161BC7D2D3B /* PremiumContentPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumContentPlan.swift; sourceTree = "<group>"; };
-		AEBDADE3661041F73D444609 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
-		AF1BB0899F28C30FD85508F0 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
-		B012EF863470A6ECF1E865F5 /* ConceptGraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConceptGraphView.swift; sourceTree = "<group>"; };
-		B4CDA81148EF2583B31ADEA6 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
-		B5D9B2B95E16F15B0CB0F989 /* GeogApexTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GeogApexTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		C3761E3A215CE1C9865006ED /* ReviewScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewScheduler.swift; sourceTree = "<group>"; };
-		CCAA4D3A4DC8D5960CE07A5C /* ExpansionData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpansionData.swift; sourceTree = "<group>"; };
-		CCCD3A72FDB61F51CA426C93 /* AscentPathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AscentPathView.swift; sourceTree = "<group>"; };
-		D5BB2BD66299779425A7BEE5 /* GeogApexTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogApexTests.swift; sourceTree = "<group>"; };
-		D655705D1092C8C4EFA3B9E9 /* GeogContentData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogContentData.swift; sourceTree = "<group>"; };
-		E0AA75DFCF00DC841AEF0111 /* ExamPracticeBlueprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamPracticeBlueprint.swift; sourceTree = "<group>"; };
-		E3FB1FD5E33261A3B99C9267 /* Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
-		EA980E098034F30A6536B79E /* ReviewProgressManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewProgressManager.swift; sourceTree = "<group>"; };
-		F275FBFFE0C77C242136AC87 /* PracticeLinker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeLinker.swift; sourceTree = "<group>"; };
+		0346A8917576F471645A330E /* TrapDrillData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrapDrillData.swift; sourceTree = "<group>"; };
+		057A2B3555D2A8F57316F96D /* MainLineData+Elective3Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective3Supplement.swift"; sourceTree = "<group>"; };
+		0A3E511C4526895190178741 /* AuthoredSubjectiveQuestionData+Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Core.swift"; sourceTree = "<group>"; };
+		0ACB0F8A561797E1BD533029 /* AuthoredQuestionData+Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Core.swift"; sourceTree = "<group>"; };
+		0C48815001B23E08F0C88F32 /* MainLineData+DeepOriginal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepOriginal.swift"; sourceTree = "<group>"; };
+		0C953056B94AF8C7CF361877 /* MainLineData+Required1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Required1.swift"; sourceTree = "<group>"; };
+		0FECED517E08790C943AE56F /* AuthoredSubjectiveQuestionData+Batch5.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch5.swift"; sourceTree = "<group>"; };
+		110A336CEA103F3BF9370937 /* GeogApexApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogApexApp.swift; sourceTree = "<group>"; };
+		1CD8A5A277040B21CB50E4AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		205344975BB304A27E0CAD1C /* AuthoredQuestionData+Required1Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Required1Supplement.swift"; sourceTree = "<group>"; };
+		241B889C2E47EA15CE7DE9A7 /* PracticeLinker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeLinker.swift; sourceTree = "<group>"; };
+		2999DB9EDE85B06EF771ADFC /* ExamPracticeBlueprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamPracticeBlueprint.swift; sourceTree = "<group>"; };
+		2B011F96F5D82364BB699E6F /* MainLineData+Required2Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Required2Supplement.swift"; sourceTree = "<group>"; };
+		2BC3DF26A16D0DD8CDB147B6 /* AuthoredQuestionData+Elective3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective3.swift"; sourceTree = "<group>"; };
+		2F4D839441A0D7F3EEABF798 /* MainLineData+Elective2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective2.swift"; sourceTree = "<group>"; };
+		3229F8DFE85AD43E2992508A /* AuthoredSubjectiveQuestionData+Batch6.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch6.swift"; sourceTree = "<group>"; };
+		343A40181C51866749B22341 /* GeographyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyModels.swift; sourceTree = "<group>"; };
+		3777CDF8071C3300F44E2610 /* GeogContentData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogContentData.swift; sourceTree = "<group>"; };
+		3A87F951705E8F4C45B91269 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		3BA05E7E63DC0683A7693AF2 /* GeogApexTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeogApexTests.swift; sourceTree = "<group>"; };
+		3C2EC1A1BBBF47CBFB748F7C /* AuthoredSubjectiveQuestionData+Batch2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch2.swift"; sourceTree = "<group>"; };
+		3E6144453B6A87449A00DC97 /* ProgressManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressManager.swift; sourceTree = "<group>"; };
+		3F145900E256882551717D39 /* MainLineData+DeepBatch6.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch6.swift"; sourceTree = "<group>"; };
+		41F482CA68ADB81149A4BCE0 /* AuthoredQuestionData+Sprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Sprint.swift"; sourceTree = "<group>"; };
+		444E52DBB2A70C0E7E83EC27 /* ReviewScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewScheduler.swift; sourceTree = "<group>"; };
+		4B74E6AFAE0D22670A2BCDD1 /* Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		514D357BAED9E1B8B5B0D830 /* AuthoredSubjectiveQuestionData+Batch4.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch4.swift"; sourceTree = "<group>"; };
+		57F4F6D3AACE3559224F2DB5 /* MaterialCaseData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialCaseData.swift; sourceTree = "<group>"; };
+		5F921BEA4446EFBFFB23B497 /* MainLineData+DeepBatch4.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch4.swift"; sourceTree = "<group>"; };
+		621A0182C340AFF996563EF2 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		6B14BDC5B971D69D825691A0 /* MainLineData+RegionalChina.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+RegionalChina.swift"; sourceTree = "<group>"; };
+		6EEA668A9EAF50A7E0BF3D4A /* AuthoredQuestionData+Elective1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective1.swift"; sourceTree = "<group>"; };
+		76B3263DA8B816BBF2E74FFC /* MainLineData+Sprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Sprint.swift"; sourceTree = "<group>"; };
+		7C537F23433E0CFEA57A5FD4 /* AuthoredSubjectiveQuestionData+Batch3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch3.swift"; sourceTree = "<group>"; };
+		7F7473F3DE9B714E6D4E6D11 /* GeogApexTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GeogApexTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		808CAEAE176D548096D150B5 /* AscentPathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AscentPathView.swift; sourceTree = "<group>"; };
+		87F2D3B3AFFF39CF8B2B4EF6 /* PremiumContentPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumContentPlan.swift; sourceTree = "<group>"; };
+		8AF880D3BDA9F682FEA7FE80 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		8E0666DA31B1C34F38E9E65E /* MainLineData+DeepBatch2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch2.swift"; sourceTree = "<group>"; };
+		91857E4B1DEA5C17AFB3599E /* AuthoredSubjectiveQuestionData+Original.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Original.swift"; sourceTree = "<group>"; };
+		964462D257F452B56B799DCE /* MainLineData+DeepBatch1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch1.swift"; sourceTree = "<group>"; };
+		96D1233ABE671A203239EBFE /* SubjectMatrixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectMatrixView.swift; sourceTree = "<group>"; };
+		97A240C633AD3B65C23F3271 /* MainLineData+DeepBatch3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch3.swift"; sourceTree = "<group>"; };
+		9BE8E9B8B1966761928AE62C /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		9DCCA0145527CDA21BFC509E /* AuthoredQuestionData+Elective2Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective2Supplement.swift"; sourceTree = "<group>"; };
+		A2AFC7247FFB0FE1EFAAFF8A /* AuthoredSubjectiveQuestionData+Batch1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredSubjectiveQuestionData+Batch1.swift"; sourceTree = "<group>"; };
+		A2F74CB833A6E1F6E86151DA /* AuthoredQuestionData+Required1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Required1.swift"; sourceTree = "<group>"; };
+		A6A97AF4B416E2F466415540 /* MainLineData+DeepBatch5.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch5.swift"; sourceTree = "<group>"; };
+		AA2D09BDE803FAC7B581555D /* MainLineData+Elective1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective1.swift"; sourceTree = "<group>"; };
+		AA6B049651C54BD40AAD3E35 /* MainLineData+Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Core.swift"; sourceTree = "<group>"; };
+		AD6C532F9110AAD9338B3641 /* MainLineData+DeepBatch7.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+DeepBatch7.swift"; sourceTree = "<group>"; };
+		AF4E3FD5A5F144EF376CC641 /* GeogApex.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GeogApex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0B3FD8350BF8B9E1096038A /* AuthoredQuestionData+Required2Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Required2Supplement.swift"; sourceTree = "<group>"; };
+		B0E2166A6D4D79036277F52A /* AuthoredQuestionData+RegionalChina.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+RegionalChina.swift"; sourceTree = "<group>"; };
+		B1E4DAE684B2A7CE3A879B48 /* SubjectMatrixData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectMatrixData.swift; sourceTree = "<group>"; };
+		BC61B71CE2AB1F27B0E170FE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BCCBB0CA42A6A0BA29C96548 /* PromoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromoView.swift; sourceTree = "<group>"; };
+		C01FF6ABE4A3C4AC1BCC490E /* AnswerTemplateData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerTemplateData.swift; sourceTree = "<group>"; };
+		C1128DE5EE510E9C8C3B8716 /* ThemeColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeColors.swift; sourceTree = "<group>"; };
+		C479952CCA0F84054A23F88C /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		C901BF7C7ABD6E0F2DC02C9B /* MainLineData+RegionalWorld.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+RegionalWorld.swift"; sourceTree = "<group>"; };
+		CDBD952169C27604A20A5B56 /* MainLineData+Junior.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Junior.swift"; sourceTree = "<group>"; };
+		D18DD913135AC4533AFDA703 /* MainLineData+Required2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Required2.swift"; sourceTree = "<group>"; };
+		D251C23169646601B135C048 /* AuthoredQuestionData+Required2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Required2.swift"; sourceTree = "<group>"; };
+		D3F3EDC18328BD4E6F694037 /* GeoDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoDiagramView.swift; sourceTree = "<group>"; };
+		D521C310CFC2D3CBE6969174 /* AuthoredQuestionData+Elective3Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective3Supplement.swift"; sourceTree = "<group>"; };
+		D55031F2BF4D90BEF9AEE44C /* MainLineData+Elective1Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective1Supplement.swift"; sourceTree = "<group>"; };
+		DBDFEEBC3579FB412B70476E /* BossDuelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BossDuelData.swift; sourceTree = "<group>"; };
+		E094538B537C6B49EC267BEB /* AnswerTemplateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerTemplateView.swift; sourceTree = "<group>"; };
+		E1B9B1DC10A08390B237B03E /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		E1E178094F66345162F36AC4 /* ReviewProgressManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewProgressManager.swift; sourceTree = "<group>"; };
+		E50E3E3DC7A47C2FE56ABFBA /* AuthoredQuestionData+Elective1Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective1Supplement.swift"; sourceTree = "<group>"; };
+		E7BEC9275A5CEFE771C7EE1A /* MainLineData+Required1Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Required1Supplement.swift"; sourceTree = "<group>"; };
+		E91E0821EDBDEBDEC578BAD2 /* HardPointLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardPointLabView.swift; sourceTree = "<group>"; };
+		ED1C1B25B1E2EBFCC731DB0B /* AuthoredQuestionData+Elective2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Elective2.swift"; sourceTree = "<group>"; };
+		EE2FB61AABDA2BFD34801CF4 /* AuthoredQuestionData+Junior.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthoredQuestionData+Junior.swift"; sourceTree = "<group>"; };
+		F131832812A31C2CCABEEDBF /* GeoDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoDiagram.swift; sourceTree = "<group>"; };
+		F1773F4389B833CA1C3873EE /* MainLineData+Elective2Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective2Supplement.swift"; sourceTree = "<group>"; };
+		F8B0E6E733662C3862B49EB1 /* ConceptGraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConceptGraphView.swift; sourceTree = "<group>"; };
+		FBAA44908299BFCD64446B48 /* MainLineData+Elective3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainLineData+Elective3.swift"; sourceTree = "<group>"; };
+		FC9CE6933D7EE893FB5F5431 /* TrapDrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrapDrillView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		0D864B3572E50B9A6D1CDD2F /* Profile */ = {
+		00D858DC34776624229A4000 /* Core */ = {
 			isa = PBXGroup;
 			children = (
-				B4CDA81148EF2583B31ADEA6 /* ProfileView.swift */,
-			);
-			path = Profile;
-			sourceTree = "<group>";
-		};
-		19582DE8488F2631AD62163E /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				4799D4AB5007D110090C33B6 /* GeographyModels.swift */,
-				E3FB1FD5E33261A3B99C9267 /* Stage.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		338C922ACD01A0025317B152 = {
-			isa = PBXGroup;
-			children = (
-				9A807A897172B7BDAD4DE0CF /* GeogApex */,
-				927B0C8EE7DC5644841A0A7E /* GeogApexTests */,
-				A45D9C4811C1A49195610D97 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		52694637B77A412C497E95D5 /* Onboarding */ = {
-			isa = PBXGroup;
-			children = (
-				4509B9E7601BFEBE77A8E103 /* PromoView.swift */,
-			);
-			path = Onboarding;
-			sourceTree = "<group>";
-		};
-		52A9D44A52C94373A9E0D001 /* HardPointLab */ = {
-			isa = PBXGroup;
-			children = (
-				312A1F0D77C84B8D9A4A4B11 /* HardPointLabView.swift */,
-			);
-			path = HardPointLab;
-			sourceTree = "<group>";
-		};
-		6333A82C8E752C0680BD0B72 /* AscentPath */ = {
-			isa = PBXGroup;
-			children = (
-				CCCD3A72FDB61F51CA426C93 /* AscentPathView.swift */,
-			);
-			path = AscentPath;
-			sourceTree = "<group>";
-		};
-		7555A6CD049B8F80B5667A72 /* Renderer */ = {
-			isa = PBXGroup;
-			children = (
-				31D7EF374398E179C687A699 /* DesignSystem.swift */,
-				7D815EAA4A15EB8942461AFB /* ThemeColors.swift */,
-			);
-			path = Renderer;
-			sourceTree = "<group>";
-		};
-		8D4E8E5A025BB893E0A5B503 /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				E5934D7BAD657F47203F39CA /* Engine */,
-				19582DE8488F2631AD62163E /* Models */,
-				7555A6CD049B8F80B5667A72 /* Renderer */,
+				0C4B83D28F4DA6D768AE1411 /* Engine */,
+				6B430B4DD7338C4A0D5E5BFD /* Models */,
+				A62FB249B5B30CA9F92AA6CF /* Renderer */,
 			);
 			path = Core;
 			sourceTree = "<group>";
 		};
-		927B0C8EE7DC5644841A0A7E /* GeogApexTests */ = {
+		057C40C9BCFB93D369C24BE4 /* MainLine */ = {
 			isa = PBXGroup;
 			children = (
-				D5BB2BD66299779425A7BEE5 /* GeogApexTests.swift */,
+				AA6B049651C54BD40AAD3E35 /* MainLineData+Core.swift */,
+				964462D257F452B56B799DCE /* MainLineData+DeepBatch1.swift */,
+				8E0666DA31B1C34F38E9E65E /* MainLineData+DeepBatch2.swift */,
+				97A240C633AD3B65C23F3271 /* MainLineData+DeepBatch3.swift */,
+				5F921BEA4446EFBFFB23B497 /* MainLineData+DeepBatch4.swift */,
+				A6A97AF4B416E2F466415540 /* MainLineData+DeepBatch5.swift */,
+				3F145900E256882551717D39 /* MainLineData+DeepBatch6.swift */,
+				AD6C532F9110AAD9338B3641 /* MainLineData+DeepBatch7.swift */,
+				0C48815001B23E08F0C88F32 /* MainLineData+DeepOriginal.swift */,
+				AA2D09BDE803FAC7B581555D /* MainLineData+Elective1.swift */,
+				D55031F2BF4D90BEF9AEE44C /* MainLineData+Elective1Supplement.swift */,
+				2F4D839441A0D7F3EEABF798 /* MainLineData+Elective2.swift */,
+				F1773F4389B833CA1C3873EE /* MainLineData+Elective2Supplement.swift */,
+				FBAA44908299BFCD64446B48 /* MainLineData+Elective3.swift */,
+				057A2B3555D2A8F57316F96D /* MainLineData+Elective3Supplement.swift */,
+				CDBD952169C27604A20A5B56 /* MainLineData+Junior.swift */,
+				6B14BDC5B971D69D825691A0 /* MainLineData+RegionalChina.swift */,
+				C901BF7C7ABD6E0F2DC02C9B /* MainLineData+RegionalWorld.swift */,
+				0C953056B94AF8C7CF361877 /* MainLineData+Required1.swift */,
+				E7BEC9275A5CEFE771C7EE1A /* MainLineData+Required1Supplement.swift */,
+				D18DD913135AC4533AFDA703 /* MainLineData+Required2.swift */,
+				2B011F96F5D82364BB699E6F /* MainLineData+Required2Supplement.swift */,
+				76B3263DA8B816BBF2E74FFC /* MainLineData+Sprint.swift */,
 			);
-			path = GeogApexTests;
+			path = MainLine;
 			sourceTree = "<group>";
 		};
-		9A807A897172B7BDAD4DE0CF /* GeogApex */ = {
+		0C4B83D28F4DA6D768AE1411 /* Engine */ = {
 			isa = PBXGroup;
 			children = (
-				D1C4B42677E246AE76097C73 /* App */,
-				8D4E8E5A025BB893E0A5B503 /* Core */,
-				FE4004CDEC84E929C76B5B4D /* Features */,
-				F677F65D54D382CFE8C41933 /* Resources */,
-			);
-			path = GeogApex;
-			sourceTree = "<group>";
-		};
-		A45D9C4811C1A49195610D97 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				6DB34A56551108A7331B3F37 /* GeogApex.app */,
-				B5D9B2B95E16F15B0CB0F989 /* GeogApexTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		AB87D8F41A775193BCF95E8B /* Training */ = {
-			isa = PBXGroup;
-			children = (
-				03DF71447E250A01D376CF21 /* AnswerTemplateView.swift */,
-				AF1BB0899F28C30FD85508F0 /* ReviewView.swift */,
-				01EA793C87972B24B1C094F8 /* SubjectMatrixView.swift */,
-				3A085CBBCB508AE30B3C8D28 /* TrainingView.swift */,
-				9C212E781575E286690DC42B /* TrapDrillView.swift */,
-			);
-			path = Training;
-			sourceTree = "<group>";
-		};
-		D1C4B42677E246AE76097C73 /* App */ = {
-			isa = PBXGroup;
-			children = (
-				3108101FBDD42EAC32AFBB15 /* GeogApexApp.swift */,
-				A9EF23838627CA33AC1394BC /* RootView.swift */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		D813C52CD28918655F9CA3A7 /* Paywall */ = {
-			isa = PBXGroup;
-			children = (
-				AEBDADE3661041F73D444609 /* PaywallView.swift */,
-			);
-			path = Paywall;
-			sourceTree = "<group>";
-		};
-		E5934D7BAD657F47203F39CA /* Engine */ = {
-			isa = PBXGroup;
-			children = (
-				4138FBE7C14D1BAC9F7F565D /* AuthoredPracticeData.swift */,
-				E0AA75DFCF00DC841AEF0111 /* ExamPracticeBlueprint.swift */,
-				CCAA4D3A4DC8D5960CE07A5C /* ExpansionData.swift */,
-				D655705D1092C8C4EFA3B9E9 /* GeogContentData.swift */,
-				F275FBFFE0C77C242136AC87 /* PracticeLinker.swift */,
-				AE9015C1A04B9161BC7D2D3B /* PremiumContentPlan.swift */,
-				01F150070B8C8759EA817412 /* ProgressManager.swift */,
-				2C4F194A2001A3FBB6250412 /* PurchaseManager.swift */,
-				EA980E098034F30A6536B79E /* ReviewProgressManager.swift */,
-				C3761E3A215CE1C9865006ED /* ReviewScheduler.swift */,
+				2999DB9EDE85B06EF771ADFC /* ExamPracticeBlueprint.swift */,
+				3777CDF8071C3300F44E2610 /* GeogContentData.swift */,
+				241B889C2E47EA15CE7DE9A7 /* PracticeLinker.swift */,
+				87F2D3B3AFFF39CF8B2B4EF6 /* PremiumContentPlan.swift */,
+				3E6144453B6A87449A00DC97 /* ProgressManager.swift */,
+				C479952CCA0F84054A23F88C /* PurchaseManager.swift */,
+				E1E178094F66345162F36AC4 /* ReviewProgressManager.swift */,
+				444E52DBB2A70C0E7E83EC27 /* ReviewScheduler.swift */,
+				FD271608F2449F89AD293CE1 /* Authored */,
+				0D9E920E0B5AEA9ECEC98DB7 /* Expansion */,
+				057C40C9BCFB93D369C24BE4 /* MainLine */,
 			);
 			path = Engine;
 			sourceTree = "<group>";
 		};
-		F677F65D54D382CFE8C41933 /* Resources */ = {
+		0D9E920E0B5AEA9ECEC98DB7 /* Expansion */ = {
 			isa = PBXGroup;
 			children = (
-				00472826424FD4B036B492A3 /* Assets.xcassets */,
+				C01FF6ABE4A3C4AC1BCC490E /* AnswerTemplateData.swift */,
+				DBDFEEBC3579FB412B70476E /* BossDuelData.swift */,
+				57F4F6D3AACE3559224F2DB5 /* MaterialCaseData.swift */,
+				B1E4DAE684B2A7CE3A879B48 /* SubjectMatrixData.swift */,
+				0346A8917576F471645A330E /* TrapDrillData.swift */,
+			);
+			path = Expansion;
+			sourceTree = "<group>";
+		};
+		0FFADFC76EB8741364FBD02D /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				8AF880D3BDA9F682FEA7FE80 /* PaywallView.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		1AE55A7E2F5E4F82B806DF18 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				110A336CEA103F3BF9370937 /* GeogApexApp.swift */,
+				BC61B71CE2AB1F27B0E170FE /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1C9D1A1F2894E875767BA7F8 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				3A87F951705E8F4C45B91269 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		2160BD598749E0DE293BF264 /* GeogApex */ = {
+			isa = PBXGroup;
+			children = (
+				1AE55A7E2F5E4F82B806DF18 /* App */,
+				00D858DC34776624229A4000 /* Core */,
+				F1EBED8DF97E4D6D30926523 /* Features */,
+				86844065C895E3478DD10EFC /* Resources */,
+			);
+			path = GeogApex;
+			sourceTree = "<group>";
+		};
+		2760E1B6DE7E0B13F83E5ED9 = {
+			isa = PBXGroup;
+			children = (
+				2160BD598749E0DE293BF264 /* GeogApex */,
+				298F8F59915ED902C9A249BE /* GeogApexTests */,
+				B53C696470E85E5061FB8078 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		298F8F59915ED902C9A249BE /* GeogApexTests */ = {
+			isa = PBXGroup;
+			children = (
+				3BA05E7E63DC0683A7693AF2 /* GeogApexTests.swift */,
+			);
+			path = GeogApexTests;
+			sourceTree = "<group>";
+		};
+		5135184E7BAEE89931D4CE7E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				BCCBB0CA42A6A0BA29C96548 /* PromoView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		6B430B4DD7338C4A0D5E5BFD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				343A40181C51866749B22341 /* GeographyModels.swift */,
+				4B74E6AFAE0D22670A2BCDD1 /* Stage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		86844065C895E3478DD10EFC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1CD8A5A277040B21CB50E4AD /* Assets.xcassets */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		FDF42C6816F727B38049FDE8 /* ConceptGraph */ = {
+		A62FB249B5B30CA9F92AA6CF /* Renderer */ = {
 			isa = PBXGroup;
 			children = (
-				B012EF863470A6ECF1E865F5 /* ConceptGraphView.swift */,
+				E1B9B1DC10A08390B237B03E /* DesignSystem.swift */,
+				F131832812A31C2CCABEEDBF /* GeoDiagram.swift */,
+				D3F3EDC18328BD4E6F694037 /* GeoDiagramView.swift */,
+				C1128DE5EE510E9C8C3B8716 /* ThemeColors.swift */,
+			);
+			path = Renderer;
+			sourceTree = "<group>";
+		};
+		B030000FA48DE4A849726A3C /* Training */ = {
+			isa = PBXGroup;
+			children = (
+				E094538B537C6B49EC267BEB /* AnswerTemplateView.swift */,
+				9BE8E9B8B1966761928AE62C /* ReviewView.swift */,
+				96D1233ABE671A203239EBFE /* SubjectMatrixView.swift */,
+				621A0182C340AFF996563EF2 /* TrainingView.swift */,
+				FC9CE6933D7EE893FB5F5431 /* TrapDrillView.swift */,
+			);
+			path = Training;
+			sourceTree = "<group>";
+		};
+		B449A336D204C40BDA31562A /* ConceptGraph */ = {
+			isa = PBXGroup;
+			children = (
+				F8B0E6E733662C3862B49EB1 /* ConceptGraphView.swift */,
 			);
 			path = ConceptGraph;
 			sourceTree = "<group>";
 		};
-		FE4004CDEC84E929C76B5B4D /* Features */ = {
+		B53C696470E85E5061FB8078 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				6333A82C8E752C0680BD0B72 /* AscentPath */,
-				FDF42C6816F727B38049FDE8 /* ConceptGraph */,
-				52A9D44A52C94373A9E0D001 /* HardPointLab */,
-				52694637B77A412C497E95D5 /* Onboarding */,
-				D813C52CD28918655F9CA3A7 /* Paywall */,
-				0D864B3572E50B9A6D1CDD2F /* Profile */,
-				AB87D8F41A775193BCF95E8B /* Training */,
+				AF4E3FD5A5F144EF376CC641 /* GeogApex.app */,
+				7F7473F3DE9B714E6D4E6D11 /* GeogApexTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EFFE4F527265EE3228A3B8E7 /* AscentPath */ = {
+			isa = PBXGroup;
+			children = (
+				808CAEAE176D548096D150B5 /* AscentPathView.swift */,
+			);
+			path = AscentPath;
+			sourceTree = "<group>";
+		};
+		F1EBED8DF97E4D6D30926523 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EFFE4F527265EE3228A3B8E7 /* AscentPath */,
+				B449A336D204C40BDA31562A /* ConceptGraph */,
+				F31AFAF08A2B8126EF53D789 /* HardPointLab */,
+				5135184E7BAEE89931D4CE7E /* Onboarding */,
+				0FFADFC76EB8741364FBD02D /* Paywall */,
+				1C9D1A1F2894E875767BA7F8 /* Profile */,
+				B030000FA48DE4A849726A3C /* Training */,
 			);
 			path = Features;
+			sourceTree = "<group>";
+		};
+		F31AFAF08A2B8126EF53D789 /* HardPointLab */ = {
+			isa = PBXGroup;
+			children = (
+				E91E0821EDBDEBDEC578BAD2 /* HardPointLabView.swift */,
+			);
+			path = HardPointLab;
+			sourceTree = "<group>";
+		};
+		FD271608F2449F89AD293CE1 /* Authored */ = {
+			isa = PBXGroup;
+			children = (
+				0ACB0F8A561797E1BD533029 /* AuthoredQuestionData+Core.swift */,
+				6EEA668A9EAF50A7E0BF3D4A /* AuthoredQuestionData+Elective1.swift */,
+				E50E3E3DC7A47C2FE56ABFBA /* AuthoredQuestionData+Elective1Supplement.swift */,
+				ED1C1B25B1E2EBFCC731DB0B /* AuthoredQuestionData+Elective2.swift */,
+				9DCCA0145527CDA21BFC509E /* AuthoredQuestionData+Elective2Supplement.swift */,
+				2BC3DF26A16D0DD8CDB147B6 /* AuthoredQuestionData+Elective3.swift */,
+				D521C310CFC2D3CBE6969174 /* AuthoredQuestionData+Elective3Supplement.swift */,
+				EE2FB61AABDA2BFD34801CF4 /* AuthoredQuestionData+Junior.swift */,
+				B0E2166A6D4D79036277F52A /* AuthoredQuestionData+RegionalChina.swift */,
+				A2F74CB833A6E1F6E86151DA /* AuthoredQuestionData+Required1.swift */,
+				205344975BB304A27E0CAD1C /* AuthoredQuestionData+Required1Supplement.swift */,
+				D251C23169646601B135C048 /* AuthoredQuestionData+Required2.swift */,
+				B0B3FD8350BF8B9E1096038A /* AuthoredQuestionData+Required2Supplement.swift */,
+				41F482CA68ADB81149A4BCE0 /* AuthoredQuestionData+Sprint.swift */,
+				A2AFC7247FFB0FE1EFAAFF8A /* AuthoredSubjectiveQuestionData+Batch1.swift */,
+				3C2EC1A1BBBF47CBFB748F7C /* AuthoredSubjectiveQuestionData+Batch2.swift */,
+				7C537F23433E0CFEA57A5FD4 /* AuthoredSubjectiveQuestionData+Batch3.swift */,
+				514D357BAED9E1B8B5B0D830 /* AuthoredSubjectiveQuestionData+Batch4.swift */,
+				0FECED517E08790C943AE56F /* AuthoredSubjectiveQuestionData+Batch5.swift */,
+				3229F8DFE85AD43E2992508A /* AuthoredSubjectiveQuestionData+Batch6.swift */,
+				0A3E511C4526895190178741 /* AuthoredSubjectiveQuestionData+Core.swift */,
+				91857E4B1DEA5C17AFB3599E /* AuthoredSubjectiveQuestionData+Original.swift */,
+			);
+			path = Authored;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		B5D95200BA9D4400CB2738B5 /* GeogApexTests */ = {
+		57C64BAD1CDCCA41EEFF0ED1 /* GeogApexTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0D923A25A4C2938FA11F5038 /* Build configuration list for PBXNativeTarget "GeogApexTests" */;
+			buildConfigurationList = 3D51AD860DEBB52393DCAB12 /* Build configuration list for PBXNativeTarget "GeogApexTests" */;
 			buildPhases = (
-				9D2293869586421B9BBA9F5D /* Sources */,
+				67F024CBFDF91F2246E0550B /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				EC6B9A739937F07C74FC7EC3 /* PBXTargetDependency */,
+				7097F69E7EE8F425F3F9E169 /* PBXTargetDependency */,
 			);
 			name = GeogApexTests;
 			packageProductDependencies = (
 			);
 			productName = GeogApexTests;
-			productReference = B5D9B2B95E16F15B0CB0F989 /* GeogApexTests.xctest */;
+			productReference = 7F7473F3DE9B714E6D4E6D11 /* GeogApexTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		B6BD3C78980DC92C5BD7121B /* GeogApex */ = {
+		BDBB370BFE549466D3DCF86C /* GeogApex */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 041E7912B741715400A02BF0 /* Build configuration list for PBXNativeTarget "GeogApex" */;
+			buildConfigurationList = 79CF47E47CE5533C5267D66E /* Build configuration list for PBXNativeTarget "GeogApex" */;
 			buildPhases = (
-				9597C7B512D519D52F184D29 /* Sources */,
-				B59DC909C50A7611D0F0577D /* Resources */,
+				BDEE88AC956C5719C6BBCB21 /* Sources */,
+				03AD8319D0160ABB3C7A36C6 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -292,104 +466,156 @@
 			packageProductDependencies = (
 			);
 			productName = GeogApex;
-			productReference = 6DB34A56551108A7331B3F37 /* GeogApex.app */;
+			productReference = AF4E3FD5A5F144EF376CC641 /* GeogApex.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		1CC5F7A8DE3A71FE3B656484 /* Project object */ = {
+		C34FF62BB340EADB2EFB729D /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
 			};
-			buildConfigurationList = D283BDA1B78C7FA3B624486D /* Build configuration list for PBXProject "GeogApex" */;
+			buildConfigurationList = A40A7276C10E0699526B4DE0 /* Build configuration list for PBXProject "GeogApex" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
 			);
-			mainGroup = 338C922ACD01A0025317B152;
+			mainGroup = 2760E1B6DE7E0B13F83E5ED9;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = A45D9C4811C1A49195610D97 /* Products */;
+			productRefGroup = B53C696470E85E5061FB8078 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				B6BD3C78980DC92C5BD7121B /* GeogApex */,
-				B5D95200BA9D4400CB2738B5 /* GeogApexTests */,
+				BDBB370BFE549466D3DCF86C /* GeogApex */,
+				57C64BAD1CDCCA41EEFF0ED1 /* GeogApexTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		B59DC909C50A7611D0F0577D /* Resources */ = {
+		03AD8319D0160ABB3C7A36C6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EDBADA56565E17BB44B20BD0 /* Assets.xcassets in Resources */,
+				FF2A5AD2F71A1EBB0FDE3D50 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		9597C7B512D519D52F184D29 /* Sources */ = {
+		67F024CBFDF91F2246E0550B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9685187525F60C8802B47F8D /* AnswerTemplateView.swift in Sources */,
-				F8159175684100F744FF422A /* AscentPathView.swift in Sources */,
-				0B91D3038BCCFBF838E655C2 /* AuthoredPracticeData.swift in Sources */,
-				7F21F888EBBA52A797604132 /* ConceptGraphView.swift in Sources */,
-				EDB96B957B2FCC29C53841E1 /* DesignSystem.swift in Sources */,
-				DF22D11616704765B41625C1 /* ExamPracticeBlueprint.swift in Sources */,
-				0DF8B77BEED4BE6F1EA3D2AD /* ExpansionData.swift in Sources */,
-				62DAF7F99A43A65B70AC8D82 /* PaywallView.swift in Sources */,
-				281C4DDA429D7D98DAD70DAB /* GeogApexApp.swift in Sources */,
-				3C6B543358B67BF9409B469D /* GeogContentData.swift in Sources */,
-				7A7DC3FAC679E7F5D3F4CD6F /* GeographyModels.swift in Sources */,
-				312A1F0E77C84B8D9A4A4B11 /* HardPointLabView.swift in Sources */,
-				2A5E8FCA5BF0EECECACB8F5D /* PracticeLinker.swift in Sources */,
-				A22811296C9910A8DC664F9C /* PremiumContentPlan.swift in Sources */,
-				D6CA415EF601B238BA29A83C /* ProfileView.swift in Sources */,
-				F78A7FCC99DCA33243041E15 /* ProgressManager.swift in Sources */,
-				9B0E748ADA766E44CA637283 /* PromoView.swift in Sources */,
-				E8A674FDC8AFB90795E28003 /* PurchaseManager.swift in Sources */,
-				035C9B93C994E81C00C5FE8F /* ReviewProgressManager.swift in Sources */,
-				3411248F7C00C4CD9A866283 /* ReviewScheduler.swift in Sources */,
-				40BDFC3C5EA656FCAFD5620A /* ReviewView.swift in Sources */,
-				C5AEC3DF548B3FC71457A239 /* RootView.swift in Sources */,
-				F64466B165424D5F75E84C6A /* Stage.swift in Sources */,
-				ADDC933474E024DD00AF7F41 /* SubjectMatrixView.swift in Sources */,
-				D82503ADC90D4B4FCF2B8A9B /* ThemeColors.swift in Sources */,
-				4D05A2AB923F0DAD971F7E17 /* TrainingView.swift in Sources */,
-				36ACB8C8F6FBBF4FBC2A16EC /* TrapDrillView.swift in Sources */,
+				24AF78ABB6915A6921B107A5 /* GeogApexTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9D2293869586421B9BBA9F5D /* Sources */ = {
+		BDEE88AC956C5719C6BBCB21 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				95DF7035F4C67CA5B9F2ACEA /* GeogApexTests.swift in Sources */,
+				6A38AB1A1EF7C35E5EA10EA1 /* AnswerTemplateData.swift in Sources */,
+				7A0C8061552608B3D896E659 /* AnswerTemplateView.swift in Sources */,
+				0DAF2ABFE8446725E03BFB08 /* AscentPathView.swift in Sources */,
+				F01F51220761DBCF103848CB /* AuthoredQuestionData+Core.swift in Sources */,
+				F008E11925CB47745C248728 /* AuthoredQuestionData+Elective1.swift in Sources */,
+				F84D8DC23D02974EC9786747 /* AuthoredQuestionData+Elective1Supplement.swift in Sources */,
+				EF52282C597B5D1057AD3FCE /* AuthoredQuestionData+Elective2.swift in Sources */,
+				8F2F4CB0D5F333D4CCF50E91 /* AuthoredQuestionData+Elective2Supplement.swift in Sources */,
+				B07838C313A59C584245E712 /* AuthoredQuestionData+Elective3.swift in Sources */,
+				D6B649A1C915573DA5248562 /* AuthoredQuestionData+Elective3Supplement.swift in Sources */,
+				21DD03F268508877C4467FCB /* AuthoredQuestionData+Junior.swift in Sources */,
+				A92341E8ED14C76145660DCC /* AuthoredQuestionData+RegionalChina.swift in Sources */,
+				5A9AAD094C3448976AE07B2E /* AuthoredQuestionData+Required1.swift in Sources */,
+				228B14E584DEC2505274F3CA /* AuthoredQuestionData+Required1Supplement.swift in Sources */,
+				4AF1B3A007A6FC4B1196B781 /* AuthoredQuestionData+Required2.swift in Sources */,
+				249B2A7CDE6918BD8B8D92D1 /* AuthoredQuestionData+Required2Supplement.swift in Sources */,
+				57B5A1C91AB6312292F49E01 /* AuthoredQuestionData+Sprint.swift in Sources */,
+				8AECD497ABB98E5F63D67084 /* AuthoredSubjectiveQuestionData+Batch1.swift in Sources */,
+				DBF49876EF641E15BD91FD5E /* AuthoredSubjectiveQuestionData+Batch2.swift in Sources */,
+				B6E8D384BD57E52A45404BCF /* AuthoredSubjectiveQuestionData+Batch3.swift in Sources */,
+				27305FC0FA0811152602AECB /* AuthoredSubjectiveQuestionData+Batch4.swift in Sources */,
+				EA304CA2AC489A1F445C3D89 /* AuthoredSubjectiveQuestionData+Batch5.swift in Sources */,
+				2924C2F39FBF29E899BF94EA /* AuthoredSubjectiveQuestionData+Batch6.swift in Sources */,
+				144944BE23C83FE4425D2303 /* AuthoredSubjectiveQuestionData+Core.swift in Sources */,
+				559D9E1DF33B15AA920808D8 /* AuthoredSubjectiveQuestionData+Original.swift in Sources */,
+				6DB1D05D356D030A4DFDA383 /* BossDuelData.swift in Sources */,
+				780F06FC7A836DB599F1B7C6 /* ConceptGraphView.swift in Sources */,
+				1D9B4DF70AE452F9FAF4A8DE /* DesignSystem.swift in Sources */,
+				39A9E670CE1A48E62A504877 /* ExamPracticeBlueprint.swift in Sources */,
+				03B925AB05EBF61D1125D213 /* GeoDiagram.swift in Sources */,
+				20D058C87A9781CA40CEE50D /* GeoDiagramView.swift in Sources */,
+				47DDDADB62FC37FEAA003800 /* GeogApexApp.swift in Sources */,
+				AC26A7A518807016D86CEFEC /* GeogContentData.swift in Sources */,
+				1E25F4943FBDEDBCA1636716 /* GeographyModels.swift in Sources */,
+				ECEFF001AF26B0CFA6C5764F /* HardPointLabView.swift in Sources */,
+				CD171C0113B41A9E1E43D244 /* MainLineData+Core.swift in Sources */,
+				D9D514134913DFC02EB3D1AE /* MainLineData+DeepBatch1.swift in Sources */,
+				75BD09F665A7C4742B1E9FA6 /* MainLineData+DeepBatch2.swift in Sources */,
+				0CDC382EAE1FAE25DC9AD552 /* MainLineData+DeepBatch3.swift in Sources */,
+				39519D56E54342BBE044FD75 /* MainLineData+DeepBatch4.swift in Sources */,
+				74B6D47417681B2DF16B3A47 /* MainLineData+DeepBatch5.swift in Sources */,
+				B08C4FB3D3FC71CE0DBA8AC8 /* MainLineData+DeepBatch6.swift in Sources */,
+				0915B80DC7FADF799FDA0EDE /* MainLineData+DeepBatch7.swift in Sources */,
+				F52122DB4224A2801236A1BF /* MainLineData+DeepOriginal.swift in Sources */,
+				5A3B7C50BA3C0D73662FCEEB /* MainLineData+Elective1.swift in Sources */,
+				649DB1C8DA6FC5FBD9B59647 /* MainLineData+Elective1Supplement.swift in Sources */,
+				D80BAFEAE3EAF4F752B9CB1D /* MainLineData+Elective2.swift in Sources */,
+				42989CABFEC0DA0FDBC5AC06 /* MainLineData+Elective2Supplement.swift in Sources */,
+				12EE6AC14A094C83B6B56C2B /* MainLineData+Elective3.swift in Sources */,
+				5D2B2E14AA395A75841523E0 /* MainLineData+Elective3Supplement.swift in Sources */,
+				002F6E4FC0E2FBA03236A778 /* MainLineData+Junior.swift in Sources */,
+				14446B114C91465A79A82746 /* MainLineData+RegionalChina.swift in Sources */,
+				6879C1F6271A72624E1151B6 /* MainLineData+RegionalWorld.swift in Sources */,
+				B3F5F67496D7F27961E380F0 /* MainLineData+Required1.swift in Sources */,
+				2B4DD9BDFFBFEE675FD316B3 /* MainLineData+Required1Supplement.swift in Sources */,
+				A9792AC3F9A82FA003E6050F /* MainLineData+Required2.swift in Sources */,
+				0E9C78A99A629FCF380665E5 /* MainLineData+Required2Supplement.swift in Sources */,
+				963A11598EEDBAA8EC016D5A /* MainLineData+Sprint.swift in Sources */,
+				D89D1751D9B5BFCBAB29EB23 /* MaterialCaseData.swift in Sources */,
+				F506A89034658607D7E87536 /* PaywallView.swift in Sources */,
+				B22730A25032CE81B5BA8B12 /* PracticeLinker.swift in Sources */,
+				0C863BC131468B9EFA3BCFDC /* PremiumContentPlan.swift in Sources */,
+				1D4080E171B7BF002EA76816 /* ProfileView.swift in Sources */,
+				DC315DBFE8F5F220D34276F5 /* ProgressManager.swift in Sources */,
+				8F5D8A651873AC3CAABFF89C /* PromoView.swift in Sources */,
+				7B65BC6840BA3F05C0928FB1 /* PurchaseManager.swift in Sources */,
+				342DE1FD1A3C1F655C1DB671 /* ReviewProgressManager.swift in Sources */,
+				D8845C4312F4D736225F740B /* ReviewScheduler.swift in Sources */,
+				1703BFFA68ABA2D8D18BDF6F /* ReviewView.swift in Sources */,
+				22FFEAE53078BEE6F4A8C4C8 /* RootView.swift in Sources */,
+				8110FAC1D4C5346D1E268709 /* Stage.swift in Sources */,
+				2A6B94A016795ECD5445905D /* SubjectMatrixData.swift in Sources */,
+				3371D2438021CA53F103E043 /* SubjectMatrixView.swift in Sources */,
+				1FF0FC343FFBE99455D95094 /* ThemeColors.swift in Sources */,
+				DBE0FCED784E83A227D8F1CD /* TrainingView.swift in Sources */,
+				B0EA88D4611DC82378533609 /* TrapDrillData.swift in Sources */,
+				159C58D2E869DE2ACDC2575A /* TrapDrillView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		EC6B9A739937F07C74FC7EC3 /* PBXTargetDependency */ = {
+		7097F69E7EE8F425F3F9E169 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = B6BD3C78980DC92C5BD7121B /* GeogApex */;
-			targetProxy = E728654B2C7B96843FFC2341 /* PBXContainerItemProxy */;
+			target = BDBB370BFE549466D3DCF86C /* GeogApex */;
+			targetProxy = D00B1DDAD31C357C8A84F720 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		0C0314E6F666A3DFAF1C904E /* Debug */ = {
+		0133D2DF08D0675B5C38256D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -456,7 +682,7 @@
 			};
 			name = Debug;
 		};
-		80282D6F2DF0B16F39B891EE /* Release */ = {
+		028B3F453C9388EEDBC631FA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -471,59 +697,9 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeogApex.app/GeogApex";
 			};
-			name = Release;
-		};
-		8C0732D5A1A7A2D3C8D654AF /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = Z7F8BY55DS;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = GeogApex;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.geogapex.app;
-				PRODUCT_NAME = GeogApex;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
 			name = Debug;
 		};
-		B2BEC2E1FA8D19909A3BDF8B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = Z7F8BY55DS;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = GeogApex;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.geogapex.app;
-				PRODUCT_NAME = GeogApex;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		CAB5452C82C856AE8D807661 /* Release */ = {
+		098376E6FF86AEA653F16F5B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -583,7 +759,55 @@
 			};
 			name = Release;
 		};
-		F383E5CD82B6FBB7338B26E8 /* Debug */ = {
+		3DCDCEF8CF9633CB5A16B454 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GeogApex;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geogapex.app;
+				PRODUCT_NAME = GeogApex;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		575BCBE3A31E9FA2F30BAB6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GeogApex;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.geogapex.app;
+				PRODUCT_NAME = GeogApex;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		766147C02141D0477668B2B6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -598,39 +822,39 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeogApex.app/GeogApex";
 			};
-			name = Debug;
+			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		041E7912B741715400A02BF0 /* Build configuration list for PBXNativeTarget "GeogApex" */ = {
+		3D51AD860DEBB52393DCAB12 /* Build configuration list for PBXNativeTarget "GeogApexTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8C0732D5A1A7A2D3C8D654AF /* Debug */,
-				B2BEC2E1FA8D19909A3BDF8B /* Release */,
+				028B3F453C9388EEDBC631FA /* Debug */,
+				766147C02141D0477668B2B6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		0D923A25A4C2938FA11F5038 /* Build configuration list for PBXNativeTarget "GeogApexTests" */ = {
+		79CF47E47CE5533C5267D66E /* Build configuration list for PBXNativeTarget "GeogApex" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F383E5CD82B6FBB7338B26E8 /* Debug */,
-				80282D6F2DF0B16F39B891EE /* Release */,
+				575BCBE3A31E9FA2F30BAB6F /* Debug */,
+				3DCDCEF8CF9633CB5A16B454 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		D283BDA1B78C7FA3B624486D /* Build configuration list for PBXProject "GeogApex" */ = {
+		A40A7276C10E0699526B4DE0 /* Build configuration list for PBXProject "GeogApex" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				0C0314E6F666A3DFAF1C904E /* Debug */,
-				CAB5452C82C856AE8D807661 /* Release */,
+				0133D2DF08D0675B5C38256D /* Debug */,
+				098376E6FF86AEA653F16F5B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 1CC5F7A8DE3A71FE3B656484 /* Project object */;
+	rootObject = C34FF62BB340EADB2EFB729D /* Project object */;
 }
