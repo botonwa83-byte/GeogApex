@@ -42,6 +42,7 @@ enum MainLineData {
 
     static let deepExplanations: [String: KnowledgeExplanation] =
         originalDeepExplanations
+        .merging(backfillDeepExplanations) { _, new in new }
         .merging(batch1DeepExplanations) { _, new in new }
         .merging(batch2DeepExplanations) { _, new in new }
         .merging(batch3DeepExplanations) { _, new in new }
@@ -49,6 +50,7 @@ enum MainLineData {
         .merging(batch5DeepExplanations) { _, new in new }
         .merging(batch6DeepExplanations) { _, new in new }
         .merging(batch7DeepExplanations) { _, new in new }
+        .merging(batch8DeepExplanations) { _, new in new }
 
     static func node(_ id: String,
                       _ order: Int,

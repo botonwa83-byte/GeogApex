@@ -90,6 +90,24 @@ struct MoreView: View {
                         }
                     }
                 }
+
+                Section("关于") {
+                    NavigationLink {
+                        LegalDocumentView(title: "隐私政策", markdown: LegalDocuments.privacyPolicy)
+                    } label: {
+                        Label("隐私政策", systemImage: "hand.raised")
+                    }
+                    NavigationLink {
+                        LegalDocumentView(title: "用户协议", markdown: LegalDocuments.termsOfService)
+                    } label: {
+                        Label("用户协议", systemImage: "doc.text")
+                    }
+                    NavigationLink {
+                        LegalDocumentView(title: "内购说明", markdown: LegalDocuments.purchaseGuide)
+                    } label: {
+                        Label("内购说明", systemImage: "creditcard")
+                    }
+                }
             }
             .navigationTitle("我的")
             .sheet(isPresented: $showPaywall) { PaywallView() }

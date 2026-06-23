@@ -5,13 +5,16 @@ import Foundation
 // ...Questions 数组，再加进下面的拼接列表即可。
 enum AuthoredSubjectiveQuestionData {
     static let all: [SubjectiveQuestion] =
+        backfillQuestions +
         originalQuestions +
         batch1Questions +
         batch2Questions +
         batch3Questions +
         batch4Questions +
         batch5Questions +
-        batch6Questions
+        batch6Questions +
+        batch7Questions +
+        batch8Questions
 
     static func questions(topic: GeographyTopic) -> [SubjectiveQuestion] {
         all.filter { MainLineData.node(id: $0.nodeId)?.topic == topic }
@@ -26,7 +29,8 @@ enum AuthoredSubjectiveQuestionData {
                     _ material: String,
                     _ prompt: String,
                     _ answerPoints: [String],
-                    _ diagnostics: [String]) -> SubjectiveQuestion {
+                    _ diagnostics: [String],
+                    _ diagram: GeoDiagram? = nil) -> SubjectiveQuestion {
         SubjectiveQuestion(id: id,
                            nodeId: nodeId,
                            knowledgeId: knowledgeId,
@@ -36,6 +40,7 @@ enum AuthoredSubjectiveQuestionData {
                            material: material,
                            prompt: prompt,
                            answerPoints: answerPoints,
-                           diagnostics: diagnostics)
+                           diagnostics: diagnostics,
+                           diagram: diagram)
     }
 }

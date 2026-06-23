@@ -622,11 +622,11 @@ enum HardPointLabData {
     ]
 
     static let launchItems: [LaunchAuditItem] = [
-        LaunchAuditItem(id: "coverage", title: "知识主线与考点覆盖", detail: "已有初中基础、必修、选择性必修、冲刺方法 18 关和 36 个知识点，并有选择题、综合题、记忆卡关联。", status: .ready),
-        LaunchAuditItem(id: "hard_points", title: "高频难点深讲", detail: "已新增 8 个难点专题，但后续可以继续扩展成逐屏动画、地图案例和例题精讲。", status: .improve),
-        LaunchAuditItem(id: "authored_bank", title: "真实材料化题库", detail: "目前有手写题和生成题兜底。上架前建议继续补近似真题风格的地图、统计图、区域材料题组。", status: .improve),
-        LaunchAuditItem(id: "visual_assets", title: "地图与图表素材", detail: "当前以系统图标和文本卡为主。地理学科强依赖地图、等值线、气候图、河流示意图，建议补原创可商用素材。", status: .missing),
-        LaunchAuditItem(id: "privacy", title: "隐私与上架材料", detail: "需要补 PrivacyInfo.xcprivacy、App Store 隐私问卷、用户协议、隐私政策、付费说明和截图文案。", status: .missing),
-        LaunchAuditItem(id: "qa", title: "真机与审核测试", detail: "已有单元测试。上架前仍需真机适配、深浅色检查、离线可用检查、内购沙盒验证和无障碍字体检查。", status: .improve)
+        LaunchAuditItem(id: "coverage", title: "知识主线与考点覆盖", detail: "已覆盖初中基础、必修1/2、选择性必修1/2/3、中国分区、世界分区和冲刺方法共 48 关 96 个知识点，每个知识点都有真实手写深讲（非通用兜底）、选择题、综合题和记忆卡关联；澳大利亚/俄罗斯等少数世界区域案例仍可在后续补充。", status: .ready),
+        LaunchAuditItem(id: "hard_points", title: "高频难点深讲", detail: "8 个难点专题保留，96 个知识点已全部配齐结构化深讲（必背原文/白话理解/答题模板/易混辨析/材料触发/高分答案句/扣分提醒/默写清单），后续可继续扩展逐屏动画和更多例题精讲。", status: .ready),
+        LaunchAuditItem(id: "authored_bank", title: "真实材料化题库", detail: "已退役模板生成的兜底题库，选择题和综合题全部为手写原创，且每个知识点选择题数量达到 S 级≥3 道、A 级≥2 道下限；8 个 Boss 双解案例材料也已从共享占位文本改为真实具体案例。", status: .ready),
+        LaunchAuditItem(id: "visual_assets", title: "地图与图表素材", detail: "已新增 GeoDiagram 矢量示意图组件（等值线图、气候图、热力环流图），不含真实国界规避地图审图风险；目前只在少量题目中接入，需要继续铺开到更多高价值题目。", status: .improve),
+        LaunchAuditItem(id: "privacy", title: "隐私与上架材料", detail: "PrivacyInfo.xcprivacy 已添加（应用不收集任何数据），隐私政策/用户协议/内购说明已在\"更多 > 关于\"接入草稿文本，但开发者联系邮箱、主体名称等占位信息仍需要填写后才能上架；App Store 截图和隐私问卷仍需另外准备。", status: .improve),
+        LaunchAuditItem(id: "qa", title: "真机与审核测试", detail: "已有单元测试，且测试已收紧到强制每个知识点的选择题下限和深讲覆盖。上架前仍需真机适配、深浅色检查、离线可用检查、内购沙盒验证和无障碍字体检查。", status: .improve)
     ]
 }

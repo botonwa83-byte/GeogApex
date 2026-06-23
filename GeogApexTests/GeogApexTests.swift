@@ -25,9 +25,12 @@ final class GeogApexTests: XCTestCase {
 
         for point in MainLineData.allKnowledgePoints {
             XCTAssertNotNil(MainLineData.knowledge(id: point.id))
-            XCTAssertFalse(QuestionBank.all.filter { $0.knowledgeId == point.id }.isEmpty, "考点 \(point.id) 缺选择题")
+            let mcqCount = QuestionBank.all.filter { $0.knowledgeId == point.id }.count
+            let minMCQ = (point.grade == .s) ? 3 : 2
+            XCTAssertGreaterThanOrEqual(mcqCount, minMCQ, "考点 \(point.id)（\(point.grade.rawValue)级）选择题数量不足，至少需要\(minMCQ)道")
             XCTAssertFalse(SubjectiveQuestionData.questions(knowledgeId: point.id).isEmpty, "考点 \(point.id) 缺综合题")
             XCTAssertFalse(MemoryData.all.filter { $0.knowledgeId == point.id }.isEmpty, "考点 \(point.id) 缺记忆卡")
+            XCTAssertTrue(point.hasDeepExplanation, "考点 \(point.id) 缺真实深讲，仍依赖通用兜底解释")
         }
     }
 
@@ -52,9 +55,9 @@ final class GeogApexTests: XCTestCase {
         }
     }
 
-    func testGeneratedQuestionsAvoidRepeatedPrompts() {
+    func testAuthoredQuestionsAvoidRepeatedPrompts() {
         for point in MainLineData.allKnowledgePoints {
-            let prompts = QuestionBank.generated
+            let prompts = QuestionBank.all
                 .filter { $0.knowledgeId == point.id }
                 .map(\.prompt)
             XCTAssertEqual(Set(prompts).count, prompts.count, "考点 \(point.id) 存在重复选择题题干")
@@ -187,6 +190,14 @@ final class GeogApexTests: XCTestCase {
             XCTAssertGreaterThan(duel.timeRatio, 1)
             XCTAssertFalse(PracticeLinker.choiceQuestions(for: duel).isEmpty, duel.id)
         }
+
+        let duelMaterials = BossDuelData.all.map(\.material)
+        XCTAssertEqual(Set(duelMaterials).count, duelMaterials.count, "BossDuel 存在共享的占位材料文本")
+        let duelQuestions = BossDuelData.all.map(\.question)
+        XCTAssertEqual(Set(duelQuestions).count, duelQuestions.count, "BossDuel 存在共享的占位设问文本")
+
+        let caseMaterials = MaterialCaseData.all.map(\.material)
+        XCTAssertEqual(Set(caseMaterials).count, caseMaterials.count, "MaterialCase 存在重复材料文本")
     }
 
     func testConceptGraphAndWeaponsAreGeographySpecific() {

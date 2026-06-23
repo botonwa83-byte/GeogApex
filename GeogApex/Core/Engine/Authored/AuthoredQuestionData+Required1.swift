@@ -60,8 +60,10 @@ extension AuthoredQuestionData {
           + "B选项错误：城市是低压区，风应该从高压（郊区）吹向低压（城市）。\n"
           + "C选项错误：城市中心空气受热上升，而不是下沉。\n"
           + "D选项错误：热力环流的根本原因是地面冷热不均，与温差密切相关。",
-          ["热力环流", "城市热岛", "气压"], .weatherSystemSketch),
-        
+          ["热力环流", "城市热岛", "气压"], .weatherSystemSketch,
+          GeoDiagram(id: "diagram_aq_atm_01", title: "城市热岛环流示意", caption: "城市气温高于郊区，近地面气流由郊区流向城市。",
+                     kind: .thermalCirculation(ThermalCirculationSpec(leftLabel: "郊区（冷）", rightLabel: "城市（热）", leftIsWarmer: false)))),
+
         q("aq_atm_02", "n05", "k0501", .atmosphere, .required,
           "下列关于热力环流的叙述，正确的是：",
           ["近地面受热处形成低压，冷却处形成高压",
@@ -72,8 +74,10 @@ extension AuthoredQuestionData {
           + "B选项错误：高空的气压高低与近地面相反，近地面低压的对应高空是高压。\n"
           + "C选项错误：同一水平面上空气由高压流向低压，垂直方向上不适用这个规律。\n"
           + "D选项错误：气温高的地方近地面气压低（因为空气上升了），气温与气压一般呈负相关。",
-          ["热力环流原理", "气压高低", "气温与气压关系"], .weatherSystemSketch),
-        
+          ["热力环流原理", "气压高低", "气温与气压关系"], .weatherSystemSketch,
+          GeoDiagram(id: "diagram_aq_atm_02", title: "热力环流示意", caption: "受热一侧近地面形成低压并上升，冷却一侧近地面形成高压并下沉。",
+                     kind: .thermalCirculation(ThermalCirculationSpec(leftLabel: "冷却侧（高压）", rightLabel: "受热侧（低压）", leftIsWarmer: false)))),
+
         q("aq_atm_03", "n05", "k0502", .atmosphere, .required,
           "关于山谷风的叙述，正确的是：",
           ["白天风从谷底吹向山坡，即谷风",
@@ -84,7 +88,9 @@ extension AuthoredQuestionData {
           + "B选项错误：白天吹谷风，风从谷底吹向山坡，不是从山坡吹向谷底。\n"
           + "C选项错误：夜晚吹山风，风从山坡吹向谷底。\n"
           + "D选项错误：夜晚山坡冷却快，空气下沉，不是上升。",
-          ["山谷风", "热力环流应用", "昼夜风向变化"], .weatherSystemSketch),
+          ["山谷风", "热力环流应用", "昼夜风向变化"], .weatherSystemSketch,
+          GeoDiagram(id: "diagram_aq_atm_03", title: "白天谷风示意", caption: "白天山坡升温快、近地面形成低压，谷底气流补充上升，风从谷底吹向山坡。",
+                     kind: .thermalCirculation(ThermalCirculationSpec(leftLabel: "谷底", rightLabel: "山坡（热）", leftIsWarmer: false)))),
         
         // MARK: - n06 气候成因与气候图
         q("aq_atm_04", "n06", "k0601", .atmosphere, .required,
@@ -147,8 +153,12 @@ extension AuthoredQuestionData {
           + "B选项错误：亚热带季风气候最冷月平均气温在0°C以上，冬季温和少雨。\n"
           + "C选项错误：温带大陆性气候全年降水稀少，气温年较差更大，不是夏季多雨型。\n"
           + "D选项错误：温带海洋性气候全年温和湿润，最冷月平均气温在0°C以上，降水季节分配均匀。",
-          ["气候类型判断", "温带季风气候", "气温降水特征"], .climateCauseChain),
-        
+          ["气候类型判断", "温带季风气候", "气温降水特征"], .climateCauseChain,
+          GeoDiagram(id: "diagram_aq_atm_08", title: "某地气温曲线与降水柱状图", caption: "夏季高温多雨、冬季寒冷干燥，最冷月（1月）均温在0℃以下，雨热同期。",
+                     kind: .climateChart(ClimateChartSpec(
+                        monthlyTempC: [-4,-1,6,14,20,25,26,25,20,13,4,-2],
+                        monthlyPrecipMM: [3,5,9,22,33,78,185,160,46,19,7,2])))),
+
         // MARK: - n07 河流补给与水文特征
         q("aq_hydro_01", "n07", "k0701", .hydrologyLandform, .required,
           "东北地区河流春汛明显，主要补给来源是：",

@@ -14,8 +14,12 @@ extension AuthoredQuestionData {
           + "B选项错误：等高线的颜色深浅不代表高度差，等高距必须看图例。\n"
           + "C选项错误：地图大小与等高距没有关系。\n"
           + "D选项错误：地名数量与等高距无关。",
-          ["等值线判读", "等高距", "读图顺序"], .isolineDecoder),
-        
+          ["等值线判读", "等高距", "读图顺序"], .isolineDecoder,
+          GeoDiagram(id: "diagram_aq_chart_01", title: "等高距示意", caption: "相邻等高线之间的高度差（等高距）需先看图例标注，本图等高距为100米。",
+                     kind: .isolineContour(IsolineContourSpec(
+                        gridValues: [[0,0,0,0],[100,100,100,100],[200,200,200,200],[300,300,300,300]],
+                        unit: "米")))),
+
         q("aq_chart_02", "n16", "k1601", .mapChart, .elective,
           "等高线图中，等高线向海拔高处凸出的地形部位是：",
           ["山谷", "山脊", "陡崖", "鞍部"], 0,
@@ -23,7 +27,11 @@ extension AuthoredQuestionData {
           + "B选项错误：山脊的等高线向海拔低处凸出。\n"
           + "C选项错误：陡崖处多条等高线重合。\n"
           + "D选项错误：鞍部是两个山顶之间的低地，等高线呈闭合状但数值中间低四周高。",
-          ["等高线判读", "山谷地形", "凸高为谷"], .isolineDecoder),
+          ["等高线判读", "山谷地形", "凸高为谷"], .isolineDecoder,
+          GeoDiagram(id: "diagram_aq_chart_02", title: "山谷地形等高线示意", caption: "数值从四周向中央降低，中央低地为山谷，等高线在此向海拔高处凸出。",
+                     kind: .isolineContour(IsolineContourSpec(
+                        gridValues: [[100,100,100,100,100],[100,90,80,90,100],[100,80,60,80,100],[100,90,80,90,100],[100,100,100,100,100]],
+                        unit: "米")))),
         
         q("aq_chart_03", "n16", "k1602", .mapChart, .elective,
           "读统计图时，首先应该做的是：",

@@ -5,6 +5,7 @@ import Foundation
 // ...Questions 数组，再加进下面的拼接列表即可。
 enum AuthoredQuestionData {
     static let all: [GeographyQuestion] =
+        backfillQuestions +
         juniorQuestions +
         required1Questions +
         required2Questions +
@@ -17,6 +18,7 @@ enum AuthoredQuestionData {
         elective2SupplementQuestions +
         elective3SupplementQuestions +
         regionalChinaQuestions +
+        regionalWorldQuestions +
         sprintQuestions
 
     static func questions(topic: GeographyTopic) -> [GeographyQuestion] {

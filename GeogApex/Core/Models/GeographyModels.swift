@@ -272,14 +272,6 @@ struct LearningNode: Codable, Identifiable {
     let practiceIds: [String]
     var bossCaseId: String? = nil
     var weaponUnlocked: GeographyWeapon? = nil
-
-    var allPracticeIds: [String] {
-        MainLineData.coveragePoints(for: self).flatMap { point in
-            (0..<QuestionBank.questionCount(for: point.grade)).map { variant in
-                "q_\(id)_\(point.id)_\(variant)"
-            }
-        }
-    }
 }
 
 enum NodeState {

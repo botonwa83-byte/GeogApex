@@ -21,6 +21,10 @@ struct GeoDiagramView: View {
                     ClimateChartCanvas(spec: spec)
                 case .thermalCirculation(let spec):
                     ThermalCirculationCanvas(spec: spec)
+                case .dualSeriesChart(let spec):
+                    DualSeriesChartCanvas(spec: spec)
+                case .populationPyramid(let spec):
+                    PopulationPyramidCanvas(spec: spec)
                 }
             }
             .frame(height: 180)
@@ -174,5 +178,70 @@ private struct ThermalCirculationCanvas: View {
         head.addLine(to: CGPoint(x: to, y: y))
         head.addLine(to: CGPoint(x: to - dir * 8, y: y + 5))
         context.stroke(head, with: .color(color), lineWidth: 1.5)
+    }
+}
+
+private struct DualSeriesChartCanvas: View {
+    let spec: DualSeriesChartSpec
+
+    var body: some View {
+        Canvas { context, size in
+            let count = spec.xLabels.count
+            guard count > 1 else { return }
+            let colW = size.width / CGFloat(count - 1)
+            let allValues = spec.seriesA + (spec.seriesB ?? [])
+            guard let minV = allValues.min(), let maxV = allValues.max(), maxV > minV else { return }
+            let span = maxV - minV
+
+            func path(for series: [Double]) -> Path {
+                var path = Path()
+                for (i, v) in series.enumerated() {
+                    let t = CGFloat((v - minV) / span)
+                    let point = CGPoint(x: CGFloat(i) * colW, y: size.height * (1 - t) * 0.85 + size.height * 0.05)
+                    if i == 0 { path.move(to: point) } else { path.addLine(to: point) }
+                }
+                return path
+            }
+
+            context.stroke(path(for: spec.seriesA), with: .color(.apexLava), lineWidth: 2)
+            if let seriesB = spec.seriesB {
+                context.stroke(path(for: seriesB), with: .color(.apexStarBlue), lineWidth: 2)
+            }
+
+            context.draw(Text(spec.seriesALabel).font(.system(size: 9)).foregroundColor(.apexLava), at: CGPoint(x: size.width * 0.15, y: size.height * 0.08))
+            if let labelB = spec.seriesBLabel {
+                context.draw(Text(labelB).font(.system(size: 9)).foregroundColor(.apexStarBlue), at: CGPoint(x: size.width * 0.15, y: size.height * 0.18))
+            }
+        }
+        .padding(Spacing.lg)
+    }
+}
+
+private struct PopulationPyramidCanvas: View {
+    let spec: PopulationPyramidSpec
+
+    var body: some View {
+        Canvas { context, size in
+            let rows = spec.ageGroups.count
+            guard rows > 0 else { return }
+            let rowH = size.height / CGFloat(rows)
+            let maxValue = max((spec.malePercentages + spec.femalePercentages).max() ?? 1, 0.1)
+            let midX = size.width / 2
+            let halfWidth = size.width * 0.42
+
+            for (i, _) in spec.ageGroups.enumerated() {
+                let y = CGFloat(i) * rowH + rowH / 2
+                let maleW = CGFloat(spec.malePercentages[i] / maxValue) * halfWidth
+                let femaleW = CGFloat(spec.femalePercentages[i] / maxValue) * halfWidth
+                context.fill(Path(CGRect(x: midX - maleW, y: y - rowH * 0.35, width: maleW, height: rowH * 0.7)), with: .color(.apexStarBlue.opacity(0.7)))
+                context.fill(Path(CGRect(x: midX, y: y - rowH * 0.35, width: femaleW, height: rowH * 0.7)), with: .color(.apexLava.opacity(0.7)))
+            }
+
+            var axis = Path()
+            axis.move(to: CGPoint(x: midX, y: 0))
+            axis.addLine(to: CGPoint(x: midX, y: size.height))
+            context.stroke(axis, with: .color(.secondary.opacity(0.4)))
+        }
+        .padding(Spacing.lg)
     }
 }

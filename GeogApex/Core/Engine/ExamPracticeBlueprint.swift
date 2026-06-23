@@ -61,8 +61,7 @@ enum ExamPracticeData {
 
     static func choiceQuestions(seed: Int) -> [GeographyQuestion] {
         ExamPracticeBlueprint.choiceTopicSlots.flatMap { slot in
-            unique(rotated(AuthoredQuestionData.questions(topic: slot.topic), seed: seed) +
-                   rotated(QuestionBank.generated.filter { $0.topic == slot.topic }, seed: seed))
+            unique(rotated(AuthoredQuestionData.questions(topic: slot.topic), seed: seed))
                 .prefix(slot.count)
         }
     }
@@ -72,12 +71,8 @@ enum ExamPracticeData {
             let authoredByType = AuthoredSubjectiveQuestionData.questions(topic: slot.topic)
                 .filter { $0.questionType == slot.type }
             let authoredByTopic = AuthoredSubjectiveQuestionData.questions(topic: slot.topic)
-            let fallback = SubjectiveQuestionData.generated.filter { question in
-                MainLineData.node(id: question.nodeId)?.topic == slot.topic
-            }
             guard let picked = unique(rotated(authoredByType, seed: seed) +
-                                      rotated(authoredByTopic, seed: seed) +
-                                      rotated(fallback, seed: seed)).first else {
+                                      rotated(authoredByTopic, seed: seed)).first else {
                 return nil
             }
             return SubjectiveQuestionData.enhanced(picked, score: slot.score)

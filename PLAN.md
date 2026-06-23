@@ -88,5 +88,17 @@ GeogApex 是 Apex 系列的高考地理版，复用 PolApex/HistApex 的主线�
 
 - 项目名、scheme、bundle id、StoreKit 配置均为 GeogApex。
 - 源码不残留 PolApex/政治学科枚举或 case。
-- 高考地理核心模块覆盖自然地理、人文地理、区域发展、地图图表和综合题表达。
-- `xcodebuild build -scheme GeogApex -project GeogApex.xcodeproj -destination "generic/platform=iOS Simulator" -derivedDataPath ./DerivedData` 已通过。
+- 高考地理核心模块覆盖自然地理、人文地理、区域发展、地图图表和综合题表达，并已扩展到必修1/2、选择性必修1/2/3、中国分区、世界分区共 48 关 96 个考点（详见 `claude-memory/geogapex-dev-plan.md`）。
+- `xcodebuild build -scheme GeogApex -project GeogApex.xcodeproj -destination "generic/platform=iOS Simulator" -derivedDataPath ./DerivedData` 已通过；`xcodebuild test` 12 项测试全绿。
+- 选择题和综合题库已全部手写原创，退役了模板生成的兜底内容；每个考点的选择题数量和深讲内容由测试强制保底。
+
+## 上线前还需要人工完成的事项
+
+以下事项涉及真机/账号/审核流程，无法在当前环境完成，需要开发者自行操作：
+
+- **真机测试**：在真实 iPhone/iPad 上验证深浅色模式切换、动态字体缩放、iPad 分屏/readableWidth 布局、离线启动（无网络环境下应用应正常使用，因为内容全部本地化）。
+- **StoreKit 沙盒验证**：使用 App Store Connect 沙盒测试账号验证 `com.geogapex.app.full_unlock` 的购买、恢复购买和家长确认（pending）流程。
+- **隐私与法律文本定稿**：`Core/Engine/LegalDocuments.swift` 中的隐私政策、用户协议、内购说明已起草，但所有标记【请填写】的占位（开发者/公司名称、联系邮箱、发布日期）需要替换为真实信息后才能上架；如有正式网址，建议同时准备网页版供 App Store Connect "隐私政策网址"字段使用。
+- **App Store Connect 资料**：应用截图、预览视频、关键词、分级问卷、隐私问卷（可参照 `Resources/PrivacyInfo.xcprivacy` 中已声明的"不收集数据"作答）。
+- **无障碍检查**：VoiceOver 走一遍主要流程，检查动态字体在最大档位下的布局是否错位。
+- **可视化素材延伸**：当前 `GeoDiagram` 矢量示意图已覆盖等值线图、气候图、热力环流图、双轴统计图 4 种类型并接入 9 道题目/材料，后续可以按需继续扩展到更多题目或新增图表类型（如产业链流程图）。
