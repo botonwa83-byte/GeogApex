@@ -88,7 +88,7 @@ GeogApex 是 Apex 系列的高考地理版，复用 PolApex/HistApex 的主线�
 
 - 项目名、scheme、bundle id、StoreKit 配置均为 GeogApex。
 - 源码不残留 PolApex/政治学科枚举或 case。
-- 高考地理核心模块覆盖自然地理、人文地理、区域发展、地图图表和综合题表达，并已扩展到必修1/2、选择性必修1/2/3、中国分区、世界分区共 48 关 96 个考点（详见 `claude-memory/geogapex-dev-plan.md`）。
+- 高考地理核心模块覆盖自然地理、人文地理、区域发展、地图图表和综合题表达，并已扩展到必修1/2、选择性必修1/2/3、中国分区、世界分区（含澳大利亚/俄罗斯）共 50 关 100 个考点（详见 `claude-memory/geogapex-dev-plan.md`）。
 - `xcodebuild build -scheme GeogApex -project GeogApex.xcodeproj -destination "generic/platform=iOS Simulator" -derivedDataPath ./DerivedData` 已通过；`xcodebuild test` 12 项测试全绿。
 - 选择题和综合题库已全部手写原创，退役了模板生成的兜底内容；每个考点的选择题数量和深讲内容由测试强制保底。
 

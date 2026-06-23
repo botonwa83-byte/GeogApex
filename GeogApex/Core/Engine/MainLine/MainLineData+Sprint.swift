@@ -3,11 +3,11 @@ import Foundation
 // 冲刺：选择题排雷 + 综合题高分表达
 extension MainLineData {
     static let sprintNodes: [LearningNode] = [
-        node("n17", 47, .sprint, .sprint, "选择题图表排雷", "定位错误、单位误读、绝对化是高频失分点", .chartTrapFilter, [
+        node("n17", 49, .sprint, .sprint, "选择题图表排雷", "定位错误、单位误读、绝对化是高频失分点", .chartTrapFilter, [
             kp("k1701", "选择题排雷", "先判断选项是否符合图示信息，再判断因果关系和区域背景，最后排除绝对化表述。", .s, .template, nil, ["排雷", "图表", "因果"]),
             kp("k1702", "材料限定", "选择题答案必须受材料、图表和设问限定，不能只凭常识延伸。", .a, .boundary, nil, ["限定", "常识陷阱"])
         ]),
-        node("n18", 48, .sprint, .sprint, "综合题高分表达", "按自然原因、区位条件、影响评价、治理措施分层得分", .answerTemplate, [
+        node("n18", 50, .sprint, .sprint, "综合题高分表达", "按自然原因、区位条件、影响评价、治理措施分层得分", .answerTemplate, [
             kp("k1801", "综合题四步", "审设问定题型，切材料找信息，调模板列角度，回材料写结论。", .s, .template, nil, ["审题", "切材料", "模板"]),
             kp("k1802", "答案分层", "高分答案要有关键词、因果链、材料落点和区域限定，避免空泛堆模板。", .s, .template, "只写模板不贴材料，通常只能拿基础分。", ["关键词", "因果链", "材料"])
         ])

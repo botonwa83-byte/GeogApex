@@ -14,7 +14,8 @@ enum AuthoredSubjectiveQuestionData {
         batch5Questions +
         batch6Questions +
         batch7Questions +
-        batch8Questions
+        batch8Questions +
+        batch9Questions
 
     static func questions(topic: GeographyTopic) -> [SubjectiveQuestion] {
         all.filter { MainLineData.node(id: $0.nodeId)?.topic == topic }
