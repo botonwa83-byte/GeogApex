@@ -98,7 +98,7 @@ GeogApex 是 Apex 系列的高考地理版，复用 PolApex/HistApex 的主线�
 
 - **真机测试**：在真实 iPhone/iPad 上验证深浅色模式切换、动态字体缩放、iPad 分屏/readableWidth 布局、离线启动（无网络环境下应用应正常使用，因为内容全部本地化）。
 - **StoreKit 沙盒验证**：使用 App Store Connect 沙盒测试账号验证 `com.geogapex.app.full_unlock` 的购买、恢复购买和家长确认（pending）流程。
-- **隐私与法律文本定稿**：`Core/Engine/LegalDocuments.swift` 中的隐私政策、用户协议、内购说明已起草，但所有标记【请填写】的占位（开发者/公司名称、联系邮箱、发布日期）需要替换为真实信息后才能上架；如有正式网址，建议同时准备网页版供 App Store Connect "隐私政策网址"字段使用。
+- **隐私与法律文本**：`Core/Engine/LegalDocuments.swift`（应用内）和 `docs/{index,privacy,terms,support}.html`（网页版，参照同系列 PolApex/ChemApex 等项目的 `docs/` 结构和真实联系邮箱编写）均已定稿，已接入"更多 > 关于"。`docs/` 推送到 GitHub 并在仓库 Settings → Pages 启用"从 docs 目录发布"后，地址为 `https://botonwa83-byte.github.io/GeogApex/`，可直接填入 App Store Connect 的"隐私政策网址""支持网址"字段。
 - **App Store Connect 资料**：应用截图、预览视频、关键词、分级问卷、隐私问卷（可参照 `Resources/PrivacyInfo.xcprivacy` 中已声明的"不收集数据"作答）。
 - **无障碍检查**：VoiceOver 走一遍主要流程，检查动态字体在最大档位下的布局是否错位。
 - **可视化素材延伸**：当前 `GeoDiagram` 矢量示意图已覆盖等值线图、气候图、热力环流图、双轴统计图 4 种类型并接入 9 道题目/材料，后续可以按需继续扩展到更多题目或新增图表类型（如产业链流程图）。

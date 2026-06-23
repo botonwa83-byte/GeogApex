@@ -7,13 +7,6 @@ struct LegalDocumentView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Spacing.md) {
-                Text(LegalDocuments.placeholderNotice)
-                    .font(.caption)
-                    .foregroundColor(.apexGold)
-                    .padding(Spacing.sm)
-                    .background(Color.apexGold.opacity(0.12))
-                    .clipShape(RoundedRectangle(cornerRadius: Radius.inner))
-
                 ForEach(Array(paragraphs.enumerated()), id: \.offset) { _, line in
                     renderLine(line)
                 }

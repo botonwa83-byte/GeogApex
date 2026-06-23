@@ -626,7 +626,7 @@ enum HardPointLabData {
         LaunchAuditItem(id: "hard_points", title: "高频难点深讲", detail: "8 个难点专题保留，96 个知识点已全部配齐结构化深讲（必背原文/白话理解/答题模板/易混辨析/材料触发/高分答案句/扣分提醒/默写清单），后续可继续扩展逐屏动画和更多例题精讲。", status: .ready),
         LaunchAuditItem(id: "authored_bank", title: "真实材料化题库", detail: "已退役模板生成的兜底题库，选择题和综合题全部为手写原创，且每个知识点选择题数量达到 S 级≥3 道、A 级≥2 道下限；8 个 Boss 双解案例材料也已从共享占位文本改为真实具体案例。", status: .ready),
         LaunchAuditItem(id: "visual_assets", title: "地图与图表素材", detail: "已新增 GeoDiagram 矢量示意图组件（等值线图、气候图、热力环流图），不含真实国界规避地图审图风险；目前只在少量题目中接入，需要继续铺开到更多高价值题目。", status: .improve),
-        LaunchAuditItem(id: "privacy", title: "隐私与上架材料", detail: "PrivacyInfo.xcprivacy 已添加（应用不收集任何数据），隐私政策/用户协议/内购说明已在\"更多 > 关于\"接入草稿文本，但开发者联系邮箱、主体名称等占位信息仍需要填写后才能上架；App Store 截图和隐私问卷仍需另外准备。", status: .improve),
+        LaunchAuditItem(id: "privacy", title: "隐私与上架材料", detail: "PrivacyInfo.xcprivacy 已添加（应用不收集任何数据），隐私政策/用户协议/内购说明已在应用内（更多 > 关于）和 docs/ 网页版（参照同系列项目结构）双端定稿；docs/ 推送并启用 GitHub Pages 后即可作为 App Store Connect 的隐私政策网址。App Store 截图、预览视频和隐私问卷仍需另外准备。", status: .improve),
         LaunchAuditItem(id: "qa", title: "真机与审核测试", detail: "已有单元测试，且测试已收紧到强制每个知识点的选择题下限和深讲覆盖。上架前仍需真机适配、深浅色检查、离线可用检查、内购沙盒验证和无障碍字体检查。", status: .improve)
     ]
 }
