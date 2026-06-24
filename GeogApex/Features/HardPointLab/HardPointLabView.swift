@@ -3,10 +3,6 @@ import SwiftUI
 struct HardPointLabView: View {
     private var totalKnowledgeCount: Int { MainLineData.allKnowledgePoints.count }
     private var sCount: Int { MainLineData.allKnowledgePoints.filter { $0.grade == .s }.count }
-    private var missingKnowledgeIds: [String] {
-        let covered = Set(HardPointLabData.hardPoints.flatMap(\.knowledgeIds))
-        return MainLineData.allKnowledgePoints.map(\.id).filter { !covered.contains($0) }
-    }
 
     var body: some View {
         NavigationStack {
@@ -15,7 +11,6 @@ struct HardPointLabView: View {
                     hero
                     learningPath
                     hardPointSelector
-                    auditEntrances
                 }
                 .padding(Spacing.lg)
                 .padding(.bottom, Spacing.xxl)
@@ -48,7 +43,6 @@ struct HardPointLabView: View {
             HStack(spacing: Spacing.sm) {
                 TagChip(text: "\(totalKnowledgeCount)考点", color: .white)
                 TagChip(text: "S级 \(sCount)", color: .white)
-                TagChip(text: "上架体检", color: .white)
             }
         }
         .padding(Spacing.lg)
@@ -129,94 +123,6 @@ struct HardPointLabView: View {
         }
     }
 
-    private var auditEntrances: some View {
-        VStack(alignment: .leading, spacing: Spacing.md) {
-            SectionHeader(title: "覆盖与上架", systemImage: "checklist.checked", accent: .apexBlue)
-            HStack(spacing: Spacing.md) {
-                stat("\(MainLineData.nodes.count)", "主线关卡", .apexBlue)
-                stat("\(totalKnowledgeCount)", "知识点", .apexTeal)
-                stat("\(sCount)", "S级重点", .apexRed)
-            }
-            NavigationLink {
-                CoverageAuditDetailView()
-            } label: {
-                auditRow(icon: "checklist.checked",
-                         title: "知识点 List 与遗漏检查",
-                         subtitle: missingKnowledgeIds.isEmpty ? "当前难点专题已覆盖全部主线考点" : "还有 \(missingKnowledgeIds.count) 个考点待覆盖",
-                         color: missingKnowledgeIds.isEmpty ? .apexEmerald : .apexDanger)
-            }
-            .buttonStyle(.plain)
-
-            NavigationLink {
-                LaunchChecklistDetailView()
-            } label: {
-                auditRow(icon: "shippingbox",
-                         title: "离上架还要补什么",
-                         subtitle: "素材、隐私、题库、真机测试分项检查",
-                         color: .apexViolet)
-            }
-            .buttonStyle(.plain)
-        }
-        .cardSurface()
-    }
-
-    private func stat(_ value: String, _ label: String, _ color: Color) -> some View {
-        VStack(alignment: .leading, spacing: 3) {
-            Text(value)
-                .font(AppFont.stat(22))
-                .foregroundColor(color)
-            Text(label)
-                .font(.caption)
-                .foregroundColor(.secondary)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-    }
-
-    private func auditRow(icon: String, title: String, subtitle: String, color: Color) -> some View {
-        HStack(spacing: Spacing.md) {
-            Image(systemName: icon)
-                .font(.title3)
-                .foregroundColor(color)
-                .frame(width: 42, height: 42)
-                .background(color.opacity(0.12))
-                .clipShape(RoundedRectangle(cornerRadius: Radius.inner))
-            VStack(alignment: .leading, spacing: 3) {
-                Text(title)
-                    .font(AppFont.cardTitle)
-                    .foregroundColor(.primary)
-                Text(subtitle)
-                    .font(.caption)
-                    .foregroundColor(.secondary)
-                    .lineLimit(2)
-            }
-            Spacer()
-            Image(systemName: "chevron.right")
-                .font(.caption)
-                .foregroundColor(.secondary)
-        }
-        .padding(.vertical, 4)
-    }
-}
-
-private struct FlowTagRow: View {
-    let points: [KnowledgePoint]
-
-    var body: some View {
-        LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: Spacing.xs)], spacing: Spacing.xs) {
-            ForEach(points) { point in
-                HStack(spacing: 4) {
-                    Circle()
-                        .fill(Color.grade(point.grade))
-                        .frame(width: 6, height: 6)
-                    Text(point.title)
-                        .font(.caption2.weight(.semibold))
-                        .foregroundColor(.secondary)
-                        .lineLimit(1)
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-            }
-        }
-    }
 }
 
 struct HardPointDetailView: View {
@@ -271,101 +177,6 @@ struct HardPointDetailView: View {
     }
 }
 
-struct CoverageAuditDetailView: View {
-    private var missingKnowledgeIds: [String] {
-        let covered = Set(HardPointLabData.hardPoints.flatMap(\.knowledgeIds))
-        return MainLineData.allKnowledgePoints.map(\.id).filter { !covered.contains($0) }
-    }
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: Spacing.lg) {
-                detailHero(title: "知识点 List 与遗漏检查",
-                           subtitle: missingKnowledgeIds.isEmpty ? "当前难点专题已覆盖全部主线考点。" : "仍有主线考点未被专题覆盖，需要补充。",
-                           icon: "checklist.checked",
-                           color: missingKnowledgeIds.isEmpty ? .apexEmerald : .apexDanger)
-
-                ForEach(Stage.allCases) { stage in
-                    VStack(alignment: .leading, spacing: Spacing.md) {
-                        SectionHeader(title: stage.title, systemImage: "map", accent: stage.color)
-                        ForEach(MainLineData.nodes.filter { $0.stage == stage }) { node in
-                            VStack(alignment: .leading, spacing: Spacing.xs) {
-                                HStack {
-                                    Text(node.title)
-                                        .font(AppFont.cardTitle)
-                                    Spacer()
-                                    TagChip(text: "\(node.knowledgePoints.count)点", color: node.stage.color)
-                                }
-                                FlowTagRow(points: node.knowledgePoints)
-                            }
-                            .padding(.vertical, 4)
-                        }
-                    }
-                    .cardSurface()
-                }
-
-                textBlock("当前覆盖结论",
-                          icon: missingKnowledgeIds.isEmpty ? "checkmark.seal" : "exclamationmark.triangle",
-                          color: missingKnowledgeIds.isEmpty ? .apexEmerald : .apexDanger,
-                          text: missingKnowledgeIds.isEmpty ? "难点讲透板块已覆盖当前主线全部知识点。下一步应继续补真实高考题型、地图素材和专项讲解深度。" : "还有 \(missingKnowledgeIds.count) 个主线知识点未被难点专题覆盖：\(missingKnowledgeIds.joined(separator: "、"))")
-            }
-            .padding(Spacing.lg)
-            .readableWidth()
-        }
-        .background(Color.apexBackground.ignoresSafeArea())
-        .navigationTitle("覆盖检查")
-        .navigationBarTitleDisplayMode(.inline)
-    }
-}
-
-struct LaunchChecklistDetailView: View {
-    private var authoredChoiceCount: Int { AuthoredQuestionData.all.count }
-    private var authoredSubjectiveCount: Int { AuthoredSubjectiveQuestionData.all.count }
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: Spacing.lg) {
-                detailHero(title: "上架前体检",
-                           subtitle: "把内容、素材、隐私、内购、真机测试分开检查，避免临上架才发现缺口。",
-                           icon: "shippingbox",
-                           color: .apexViolet)
-                VStack(alignment: .leading, spacing: Spacing.md) {
-                    ForEach(HardPointLabData.launchItems) { item in
-                        HStack(alignment: .top, spacing: Spacing.md) {
-                            Image(systemName: item.status.icon)
-                                .foregroundColor(item.status.color)
-                                .frame(width: 24)
-                            VStack(alignment: .leading, spacing: 4) {
-                                HStack {
-                                    Text(item.title)
-                                        .font(AppFont.cardTitle)
-                                    TagChip(text: item.status.title, color: item.status.color)
-                                }
-                                Text(item.detail)
-                                    .font(.caption)
-                                    .foregroundColor(.secondary)
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
-                            Spacer(minLength: 0)
-                        }
-                        .padding(.vertical, 4)
-                    }
-                }
-                .cardSurface()
-                textBlock("题库规模",
-                          icon: "questionmark.circle",
-                          color: .apexBlue,
-                          text: "当前手写选择题 \(authoredChoiceCount) 道、手写主观题 \(authoredSubjectiveCount) 道，生成题可兜底，但上架前建议继续补真实材料化题组和地图题。")
-            }
-            .padding(Spacing.lg)
-            .readableWidth()
-        }
-        .background(Color.apexBackground.ignoresSafeArea())
-        .navigationTitle("上架体检")
-        .navigationBarTitleDisplayMode(.inline)
-    }
-}
-
 struct HardPoint: Identifiable {
     let id: String
     let title: String
@@ -378,43 +189,6 @@ struct HardPoint: Identifiable {
     let answerFrame: [String]
     let traps: [String]
     let knowledgeIds: [String]
-}
-
-struct LaunchAuditItem: Identifiable {
-    let id: String
-    let title: String
-    let detail: String
-    let status: LaunchAuditStatus
-}
-
-enum LaunchAuditStatus {
-    case ready
-    case improve
-    case missing
-
-    var title: String {
-        switch self {
-        case .ready: return "基本完成"
-        case .improve: return "需增强"
-        case .missing: return "待补齐"
-        }
-    }
-
-    var icon: String {
-        switch self {
-        case .ready: return "checkmark.seal.fill"
-        case .improve: return "wrench.and.screwdriver.fill"
-        case .missing: return "exclamationmark.triangle.fill"
-        }
-    }
-
-    var color: Color {
-        switch self {
-        case .ready: return .apexEmerald
-        case .improve: return .apexGold
-        case .missing: return .apexDanger
-        }
-    }
 }
 
 enum HardPointLabData {
@@ -619,14 +393,5 @@ enum HardPointLabData {
             ],
             knowledgeIds: ["k0101", "k0102", "k0201", "k0202", "k0301", "k0302", "k1601", "k1602", "k1701", "k1702", "k1801", "k1802"]
         )
-    ]
-
-    static let launchItems: [LaunchAuditItem] = [
-        LaunchAuditItem(id: "coverage", title: "知识主线与考点覆盖", detail: "已覆盖初中基础、必修1/2、选择性必修1/2/3、中国分区、世界分区（含澳大利亚/俄罗斯）和冲刺方法共 50 关 100 个知识点，每个知识点都有真实手写深讲（非通用兜底）、选择题、综合题和记忆卡关联。", status: .ready),
-        LaunchAuditItem(id: "hard_points", title: "高频难点深讲", detail: "8 个难点专题保留，100 个知识点已全部配齐结构化深讲（必背原文/白话理解/答题模板/易混辨析/材料触发/高分答案句/扣分提醒/默写清单），后续可继续扩展逐屏动画和更多例题精讲。", status: .ready),
-        LaunchAuditItem(id: "authored_bank", title: "真实材料化题库", detail: "已退役模板生成的兜底题库，选择题和综合题全部为手写原创，且每个知识点选择题数量达到 S 级≥3 道、A 级≥2 道下限；8 个 Boss 双解案例材料也已从共享占位文本改为真实具体案例。", status: .ready),
-        LaunchAuditItem(id: "visual_assets", title: "地图与图表素材", detail: "已新增 GeoDiagram 矢量示意图组件（等值线图、气候图、热力环流图），不含真实国界规避地图审图风险；目前只在少量题目中接入，需要继续铺开到更多高价值题目。", status: .improve),
-        LaunchAuditItem(id: "privacy", title: "隐私与上架材料", detail: "PrivacyInfo.xcprivacy 已添加（应用不收集任何数据），隐私政策/用户协议/内购说明已在应用内（更多 > 关于）和 docs/ 网页版（参照同系列项目结构）双端定稿；docs/ 推送并启用 GitHub Pages 后即可作为 App Store Connect 的隐私政策网址。App Store 截图、预览视频和隐私问卷仍需另外准备。", status: .improve),
-        LaunchAuditItem(id: "qa", title: "真机与审核测试", detail: "已有单元测试，且测试已收紧到强制每个知识点的选择题下限和深讲覆盖。上架前仍需真机适配、深浅色检查、离线可用检查、内购沙盒验证和无障碍字体检查。", status: .improve)
     ]
 }

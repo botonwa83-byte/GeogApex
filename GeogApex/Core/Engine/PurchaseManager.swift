@@ -17,6 +17,7 @@ final class PurchaseManager: ObservableObject {
     static let freeDuelCount = 1
     static let freeMaterialCaseCount = 1
     static let freeWeaponCount = 3
+    static let freeExamPracticeCount = 1
 
     @Published private(set) var isUnlocked: Bool = false
     @Published private(set) var product: Product?
@@ -51,6 +52,11 @@ final class PurchaseManager: ObservableObject {
     func isWeaponPremiumLocked(index: Int) -> Bool {
         guard !isUnlocked else { return false }
         return index >= Self.freeWeaponCount
+    }
+
+    func isExamPracticePremiumLocked(index: Int) -> Bool {
+        guard !isUnlocked else { return false }
+        return index >= Self.freeExamPracticeCount
     }
 
     @MainActor
@@ -128,11 +134,4 @@ final class PurchaseManager: ObservableObject {
         case .verified(let value): return value
         }
     }
-
-    #if DEBUG
-    @MainActor func debugToggle() {
-        isUnlocked.toggle()
-        UserDefaults.standard.set(isUnlocked, forKey: storageKey)
-    }
-    #endif
 }

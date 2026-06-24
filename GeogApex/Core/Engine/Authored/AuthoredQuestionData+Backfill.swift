@@ -63,7 +63,9 @@ extension AuthoredQuestionData {
           + "B选项错误：地球自转产生的是地转偏向力，影响风向但不是热力环流的根本原因。\n"
           + "C选项错误：海陆轮廓差异是影响因素之一，但根本原因仍是冷热不均。\n"
           + "D选项错误：热力环流的形成与温度密切相关。",
-          ["热力环流根本原因"], .weatherSystemSketch),
+          ["热力环流根本原因"], .weatherSystemSketch,
+          GeoDiagram(id: "diagram_aq_atm_09", title: "热力环流示意", caption: "受热地区近地面气压低、空气上升；冷却地区近地面气压高、空气下沉，水平气流由高压流向低压。",
+                     kind: .thermalCirculation(ThermalCirculationSpec(leftLabel: "冷却地区（高压）", rightLabel: "受热地区（低压）", leftIsWarmer: false)))),
 
         q("aq_atm_10", "n05", "k0502", .atmosphere, .required,
           "下列关于海陆风的叙述，正确的是：",
@@ -75,7 +77,9 @@ extension AuthoredQuestionData {
           + "B选项错误：方向说反了。\n"
           + "C选项错误：夜晚陆地降温快，风向相反，从陆地吹向海洋（陆风）。\n"
           + "D选项错误：海陆风是昼夜交替的热力环流现象，并非只在冬季出现。",
-          ["海陆风方向"], .weatherSystemSketch),
+          ["海陆风方向"], .weatherSystemSketch,
+          GeoDiagram(id: "diagram_aq_atm_10", title: "白天海风示意", caption: "白天陆地升温快、近地面形成低压，风从海洋吹向陆地（海风）；夜晚陆地降温快，风向相反（陆风）。",
+                     kind: .thermalCirculation(ThermalCirculationSpec(leftLabel: "陆地（热）", rightLabel: "海洋", leftIsWarmer: true)))),
 
         // MARK: - n06 气候成因与气候图（k0602 补1道）
         q("aq_atm_11", "n06", "k0602", .atmosphere, .required,
@@ -88,7 +92,11 @@ extension AuthoredQuestionData {
           + "B选项错误：不能直接假设半球，需要根据最高温和最低温出现的月份来判断。\n"
           + "C选项错误：月份信息（尤其是最冷月最热月出现的时间）是判断半球和气候类型的重要依据，不能忽略。\n"
           + "D选项错误：应该先读数据再下结论，而不是先假设结论再找证据，这样容易主观臆断。",
-          ["气候图判读步骤"], .climateCauseChain),
+          ["气候图判读步骤"], .climateCauseChain,
+          GeoDiagram(id: "diagram_aq_atm_11", title: "气温曲线与降水柱状图示例（温带海洋性气候）", caption: "全年气温变化平缓、年较差小，各月降水分配较均匀，判读时先看最冷月气温定温度带，再看降水季节分配定具体类型。",
+                     kind: .climateChart(ClimateChartSpec(
+                        monthlyTempC: [6, 6, 8, 10, 13, 15, 17, 17, 15, 12, 9, 7],
+                        monthlyPrecipMM: [70, 55, 60, 50, 55, 50, 45, 55, 65, 75, 80, 75])))),
 
         // MARK: - n07 河流补给与水文特征（k0701 补1道）
         q("aq_hydro_08", "n07", "k0701", .hydrologyLandform, .required,
@@ -292,7 +300,12 @@ extension AuthoredQuestionData {
           + "B选项错误：山谷处等高线向海拔高处凸出，但不会重合。\n"
           + "C选项错误：山脊处等高线向海拔低处凸出，但不会重合。\n"
           + "D选项错误：鞍部等高线呈闭合状，中间低四周高，不会出现重合。",
-          ["陡崖判读"], .isolineDecoder),
+          ["陡崖判读"], .isolineDecoder,
+          GeoDiagram(id: "diagram_aq_chart_05", title: "陡崖处等高线示意（数值短距骤变）", caption: "同一处等高线在很短水平距离内出现剧烈高度变化（如图中480米骤降到50米），表示坡度近乎垂直，即陡崖。",
+                     kind: .isolineContour(IsolineContourSpec(
+                        gridValues: [[500, 500, 500, 500], [480, 480, 480, 480], [50, 50, 50, 50], [20, 20, 20, 20]],
+                        unit: "米",
+                        highlightThreshold: 480)))),
 
         q("aq_chart_06", "n16", "k1602", .mapChart, .elective,
           "读某地区三次产业产值比重变化的统计图，下列判读方法正确的是：",

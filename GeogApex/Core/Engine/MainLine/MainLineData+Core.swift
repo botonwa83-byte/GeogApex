@@ -23,6 +23,7 @@ enum MainLineData {
         regionalChinaNodes +
         regionalWorldNodes +
         regionalWorldSupplementNodes +
+        populationStructureSupplementNodes +
         sprintNodes
 
     static var allKnowledgePoints: [KnowledgePoint] {
@@ -53,6 +54,7 @@ enum MainLineData {
         .merging(batch7DeepExplanations) { _, new in new }
         .merging(batch8DeepExplanations) { _, new in new }
         .merging(batch9DeepExplanations) { _, new in new }
+        .merging(batch10DeepExplanations) { _, new in new }
 
     static func node(_ id: String,
                       _ order: Int,

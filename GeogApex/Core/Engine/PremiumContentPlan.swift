@@ -5,7 +5,7 @@ enum PremiumContentPlan {
     static let tagline = "买到的不是题量，而是把材料读成采分点、把知识点写成高分句的能力。"
 
     static var freeSummary: String {
-        "免费已开放：初中空间底盘 \(PurchaseManager.freeNodeCount) 关、\(PurchaseManager.freeWeaponCount) 把武器、\(PurchaseManager.freeMaterialCaseCount) 个材料案例、\(PurchaseManager.freeDuelCount) 个 Boss 双解。"
+        "免费已开放：初中空间底盘 \(PurchaseManager.freeNodeCount) 关、\(PurchaseManager.freeWeaponCount) 把武器、\(PurchaseManager.freeMaterialCaseCount) 个材料案例、\(PurchaseManager.freeDuelCount) 个 Boss 双解、\(PurchaseManager.freeExamPracticeCount) 套高考比例套练。"
     }
 
     static var unlockSummary: String {

@@ -43,7 +43,14 @@ extension AuthoredQuestionData {
           + "B选项错误：应该先读图例和单位，再判断趋势。\n"
           + "C选项错误：找最值是在理解图表含义之后的步骤。\n"
           + "D选项错误：计算增长幅度是更后期的分析步骤。",
-          ["统计图判读", "读图步骤", "图例单位"], .isolineDecoder),
+          ["统计图判读", "读图步骤", "图例单位"], .isolineDecoder,
+          GeoDiagram(id: "diagram_aq_chart_03", title: "产业结构变化统计图示例", caption: "判读双系列统计图时先看图例、单位和坐标轴含义，再比较两条曲线的变化趋势，不要混淆两个系列对应的产业类型。",
+                     kind: .dualSeriesChart(DualSeriesChartSpec(
+                        xLabels: ["2000", "2005", "2010", "2015", "2020"],
+                        seriesA: [25, 20, 15, 10, 7],
+                        seriesALabel: "第一产业比重(%)",
+                        seriesB: [40, 45, 47, 45, 40],
+                        seriesBLabel: "第二产业比重(%)")))),
         
         q("aq_chart_04", "n16", "k1602", .mapChart, .elective,
           "某国2010年人口1亿，2020年人口1.2亿。关于该国人口增长的叙述，正确的是：",

@@ -101,31 +101,18 @@ struct TrainingView: View {
             Text(ExamPracticeBlueprint.sourceNote)
                 .font(.caption)
                 .foregroundColor(.secondary)
-            ForEach(ExamPracticeData.all.prefix(3)) { set in
-                NavigationLink { ExamPracticeSetView(set: set) } label: {
-                    HStack(spacing: Spacing.md) {
-                        Image(systemName: "timer")
-                            .font(.title3)
-                            .frame(width: 42, height: 42)
-                            .background(Color.apexLava.opacity(0.12))
-                            .foregroundColor(.apexLava)
-                            .clipShape(RoundedRectangle(cornerRadius: Radius.inner))
-                        VStack(alignment: .leading, spacing: 3) {
-                            Text(set.title)
-                                .font(AppFont.cardTitle)
-                                .foregroundColor(.primary)
-                            Text("按分值配比：选择题 \(set.choiceScore) 分 + 非选择题 \(set.subjectiveScore) 分")
-                                .font(.caption)
-                                .foregroundColor(.secondary)
-                        }
-                        Spacer(minLength: 0)
-                        Image(systemName: "chevron.right")
-                            .font(.caption)
-                            .foregroundColor(.secondary)
+            ForEach(Array(ExamPracticeData.all.enumerated()), id: \.element.id) { index, set in
+                if purchase.isExamPracticePremiumLocked(index: index) {
+                    Button { showPaywall = true } label: {
+                        ExamPracticeRow(set: set, locked: true)
                     }
-                    .cardSurface()
+                    .buttonStyle(.plain)
+                } else {
+                    NavigationLink { ExamPracticeSetView(set: set) } label: {
+                        ExamPracticeRow(set: set, locked: false)
+                    }
+                    .buttonStyle(.plain)
                 }
-                .buttonStyle(.plain)
             }
         }
     }
@@ -338,6 +325,39 @@ struct MemoryTypeListView: View {
                 .buttonStyle(.plain)
             }
         }
+    }
+}
+
+private struct ExamPracticeRow: View {
+    let set: ExamPracticeSet
+    let locked: Bool
+
+    var body: some View {
+        HStack(spacing: Spacing.md) {
+            Image(systemName: locked ? "crown.fill" : "timer")
+                .font(.title3)
+                .frame(width: 42, height: 42)
+                .background((locked ? Color.apexGold : Color.apexLava).opacity(0.12))
+                .foregroundColor(locked ? .apexGold : .apexLava)
+                .clipShape(RoundedRectangle(cornerRadius: Radius.inner))
+            VStack(alignment: .leading, spacing: 3) {
+                Text(set.title)
+                    .font(AppFont.cardTitle)
+                    .foregroundColor(.primary)
+                Text("按分值配比：选择题 \(set.choiceScore) 分 + 非选择题 \(set.subjectiveScore) 分")
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+            }
+            Spacer(minLength: 0)
+            if locked {
+                TagChip(text: "完整版", color: .apexGold)
+            } else {
+                Image(systemName: "chevron.right")
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+            }
+        }
+        .cardSurface()
     }
 }
 

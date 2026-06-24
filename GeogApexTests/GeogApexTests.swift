@@ -3,8 +3,8 @@ import XCTest
 
 final class GeogApexTests: XCTestCase {
     func testMainLineHasGeographyCoverage() {
-        XCTAssertEqual(MainLineData.nodes.count, 50)
-        XCTAssertEqual(Set(MainLineData.nodes.map(\.order)), Set(1...50))
+        XCTAssertEqual(MainLineData.nodes.count, 51)
+        XCTAssertEqual(Set(MainLineData.nodes.map(\.order)), Set(1...51))
         XCTAssertEqual(Set(MainLineData.nodes.map(\.id)).count, MainLineData.nodes.count)
         XCTAssertTrue(MainLineData.nodes.prefix(3).allSatisfy { $0.stage == .junior })
         XCTAssertTrue(MainLineData.nodes.contains { $0.topic == .atmosphere })

@@ -20,6 +20,7 @@ enum AuthoredQuestionData {
         regionalChinaQuestions +
         regionalWorldQuestions +
         regionalWorldSupplementQuestions +
+        populationStructureSupplementQuestions +
         sprintQuestions
 
     static func questions(topic: GeographyTopic) -> [GeographyQuestion] {
